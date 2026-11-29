@@ -75,7 +75,7 @@ title `{spec name} specification {version} — meshin.co` · meta: what the vers
 | `/spec/evals-baseline`     | evals-baseline specification     | evals-baseline specification — meshin.co     | Every published version of the evals-baseline specification, and the address to cite for each.                                                         | evals-baseline specification     | 23    | ✓       |
 | `/spec/evals-baseline/1.0` | evals-baseline specification 1.0 | evals-baseline specification 1.0 — meshin.co | The evals-baseline specification 1.0 says what a regression in an agent evaluation is, and defines the baseline file, the findings and the exit codes. | evals-baseline specification 1.0 | 26    | ✓       |
 
-### article (49)
+### article (50)
 
 title `{short answer sentence} — meshin.co` · meta: the shortAnswer sentence, uncut · body intent: problem → mechanism → fix → takeaways
 
@@ -123,6 +123,7 @@ title `{short answer sentence} — meshin.co` · meta: the shortAnswer sentence,
 | `/blog/how-to-set-ai-chat-retention-rules`                         | how to set ai chat retention rules                         | How to set AI chat retention rules — meshin.co                         | Learn how to set AI chat retention rules by mapping copies, choosing periods, configuring deletion and testing vendor handling.                       | How to set AI chat retention rules                         | 32    | ✓       |
 | `/blog/how-to-set-up-an-ai-steering-committee`                     | how to set up an ai steering committee                     | How to set up an AI steering committee — meshin.co                     | Learn how to set up an AI steering committee with clear decision rights, named owners, and a route for urgent issues.                                 | How to set up an AI steering committee                     | 32    | ✓       |
 | `/blog/how-to-stop-ai-agents-getting-stuck-in-loops`               | how to stop ai agents getting stuck in loops               | How to stop AI agents getting stuck in loops — meshin.co               | How to stop AI agents getting stuck in loops: enforce shared limits, check progress and use safe retries.                                             | How to stop AI agents getting stuck in loops               | 34    | ✓       |
+| `/blog/how-to-test-an-ai-hiring-tool-for-bias`                     | how to test an ai hiring tool for bias                     | How to test an AI hiring tool for bias — meshin.co                     | Test an AI hiring tool by comparing selection outcomes, checking data quality, and investigating gaps before use.                                     | How to test an AI hiring tool for bias                     | 31    | ✓       |
 | `/blog/how-to-trace-ai-agent-tool-calls-in-production`             | how to trace ai agent tool calls in production             | How to trace AI agent tool calls in production — meshin.co             | Trace AI agent tool calls in production with linked spans, safe fields, retry handling and checks for missing evidence.                               | How to trace AI agent tool calls in production             | 32    | ✓       |
 | `/blog/multi-agent-reference-architecture-in-production`           | multi-agent reference architecture production              | Multi-agent reference architecture in production — meshin.co           | What the sources say about multi-agent systems in production: where vendors agree, where they split, and what the research did not find.              | Multi-agent reference architecture in production           | 41    | ✓       |
 | `/blog/named-person-responsible-for-ai-risk-in-vendor-procurement` | named person responsible for ai risk in vendor procurement | Named person responsible for AI risk in vendor procurement — meshin.co | How a named AI risk owner coordinates vendor review, records decisions, and answers customer procurement questions.                                   | Named person responsible for AI risk in vendor procurement | 36    | ✓       |
@@ -160,7 +161,7 @@ title `{tag name} posts — meshin.co` · meta: all posts tagged {tag}, newest f
 | `/blog/tag/agentic-architecture`  | agentic architecture posts  | Agentic architecture posts — meshin.co  | All posts tagged Agentic architecture, newest first.  | Agentic architecture posts  | 25    | ✓       |
 | `/blog/tag/ai-governance`         | ai governance posts         | AI governance posts — meshin.co         | All posts tagged AI governance, newest first.         | AI governance posts         | 26    | ✓       |
 | `/blog/tag/ai-pilots`             | ai pilots posts             | AI pilots posts — meshin.co             | All posts tagged AI pilots, newest first.             | AI pilots posts             | 24    | ✓       |
-| `/blog/tag/ai-register`           | ai register posts           | AI register posts — meshin.co           | All posts tagged AI register, newest first.           | AI register posts           | 24    | ✓       |
+| `/blog/tag/ai-register`           | ai register posts           | AI register posts — meshin.co           | All posts tagged AI register, newest first.           | AI register posts           | 25    | ✓       |
 | `/blog/tag/eu-ai-act`             | eu ai act posts             | EU AI Act posts — meshin.co             | All posts tagged EU AI Act, newest first.             | EU AI Act posts             | 24    | ✓       |
 | `/blog/tag/evals-in-ci`           | evals in ci posts           | Evals in CI posts — meshin.co           | All posts tagged Evals in CI, newest first.           | Evals in CI posts           | 24    | ✓       |
 | `/blog/tag/llm-as-judge`          | llm as judge posts          | LLM as judge posts — meshin.co          | All posts tagged LLM as judge, newest first.          | LLM as judge posts          | 24    | ✓       |
@@ -469,11 +470,11 @@ One owning route per entity. The mention count is inbound references from other 
 | Entity                         | Owned by                                   | Mentioned by |
 | ------------------------------ | ------------------------------------------ | ------------ |
 | Agentic workflow               | `/glossary/agentic-workflow`               | 15           |
-| AI governance                  | `/glossary/ai-governance`                  | 68           |
+| AI governance                  | `/glossary/ai-governance`                  | 71           |
 | AI impact assessment           | `/glossary/ai-impact-assessment`           | 3            |
 | AI management system           | `/glossary/ai-management-system`           | 7            |
 | AI operating model             | `/glossary/ai-operating-model`             | 32           |
-| AI register                    | `/glossary/ai-register`                    | 52           |
+| AI register                    | `/glossary/ai-register`                    | 54           |
 | Conformity assessment          | `/glossary/conformity-assessment`          | 5            |
 | Data classification            | `/glossary/data-classification`            | 22           |
 | DPIA                           | `/glossary/dpia`                           | 6            |

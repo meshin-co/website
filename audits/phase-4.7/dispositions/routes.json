@@ -33,21 +33,21 @@
     "target": "/blog",
     "location": "head.title",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-assign-an-owner-to-each-ai-tool (generation record audits/autowriter/generations/2026/11/how-to-assign-an-owner-to-each-ai-tool.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "ea99e8beccdc"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "c5366baaf80f"
   },
   {
     "target": "/blog",
     "location": "body.p",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-assign-an-owner-to-each-ai-tool (generation record audits/autowriter/generations/2026/11/how-to-assign-an-owner-to-each-ai-tool.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "ea99e8beccdc"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "c5366baaf80f"
   },
   {
     "target": "/blog/ai-acceptable-use-policy-for-a-50-person-company",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-assign-an-owner-to-each-ai-tool (generation record audits/autowriter/generations/2026/11/how-to-assign-an-owner-to-each-ai-tool.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "e5a5ff13592d"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "40b667f5aab6"
   },
   {
     "target": "/blog/category/agentic-architecture",
@@ -80,8 +80,8 @@
   {
     "target": "/blog/category/governance",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-assign-an-owner-to-each-ai-tool (generation record audits/autowriter/generations/2026/11/how-to-assign-an-owner-to-each-ai-tool.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "f25632d64dd2"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "b11f14f57e6f"
   },
   {
     "target": "/blog/category/operating-model",
@@ -114,8 +114,8 @@
   {
     "target": "/blog/how-to-build-an-ai-system-register-in-a-week",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-assign-an-owner-to-each-ai-tool (generation record audits/autowriter/generations/2026/11/how-to-assign-an-owner-to-each-ai-tool.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "0b5cb5526463"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "80d60558a09b"
   },
   {
     "target": "/blog/tag/acceptable-use-policy",
@@ -148,22 +148,22 @@
     "target": "/blog/tag/ai-governance",
     "location": "head.title",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-assign-an-owner-to-each-ai-tool (generation record audits/autowriter/generations/2026/11/how-to-assign-an-owner-to-each-ai-tool.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "b9407af6a79d"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "43fd0c8449c7"
   },
   {
     "target": "/blog/tag/ai-governance",
     "location": "body.h1",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-assign-an-owner-to-each-ai-tool (generation record audits/autowriter/generations/2026/11/how-to-assign-an-owner-to-each-ai-tool.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "b9407af6a79d"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "43fd0c8449c7"
   },
   {
     "target": "/blog/tag/ai-governance",
     "location": "body.p",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-assign-an-owner-to-each-ai-tool (generation record audits/autowriter/generations/2026/11/how-to-assign-an-owner-to-each-ai-tool.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "b9407af6a79d"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "43fd0c8449c7"
   },
   {
     "target": "/blog/tag/ai-pilots",
@@ -190,22 +190,22 @@
     "target": "/blog/tag/ai-register",
     "location": "head.title",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-assign-an-owner-to-each-ai-tool (generation record audits/autowriter/generations/2026/11/how-to-assign-an-owner-to-each-ai-tool.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "f8780249a086"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "2b0a2acea063"
   },
   {
     "target": "/blog/tag/ai-register",
     "location": "body.h1",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-assign-an-owner-to-each-ai-tool (generation record audits/autowriter/generations/2026/11/how-to-assign-an-owner-to-each-ai-tool.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "f8780249a086"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "2b0a2acea063"
   },
   {
     "target": "/blog/tag/ai-register",
     "location": "body.p",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-assign-an-owner-to-each-ai-tool (generation record audits/autowriter/generations/2026/11/how-to-assign-an-owner-to-each-ai-tool.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "f8780249a086"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "2b0a2acea063"
   },
   {
     "target": "/blog/tag/eu-ai-act",

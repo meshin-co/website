@@ -1,0 +1,14 @@
+[
+  {
+    "target": "src/data/post/how-to-test-an-ai-hiring-tool-for-bias.md",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json on 2026-11-29. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json.",
+    "digest": "5bcf161b438b"
+  },
+  {
+    "target": "/blog/how-to-test-an-ai-hiring-tool-for-bias",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json on 2026-11-29. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json.",
+    "digest": "7f34c2273ae9"
+  }
+]
