@@ -1,0 +1,14 @@
+[
+  {
+    "target": "src/data/post/what-ai-controls-should-boards-ask-internal-audit-to-test.md",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json on 2026-11-30. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json.",
+    "digest": "e820480a2fe0"
+  },
+  {
+    "target": "/blog/what-ai-controls-should-boards-ask-internal-audit-to-test",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json on 2026-11-30. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json.",
+    "digest": "7da10a5e7bd7"
+  }
+]
