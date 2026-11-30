@@ -1,0 +1,294 @@
+{
+  "schema": 1,
+  "slug": "how-to-test-an-ai-hiring-tool-for-bias",
+  "runId": "46294036921-1",
+  "generatedAt": "2026-11-29T18:22:09.777Z",
+  "claim": {
+    "title": "How to test an AI hiring tool for bias",
+    "query": "how to test an ai hiring tool for bias",
+    "origin": "category",
+    "category": "governance",
+    "catchUp": {
+      "slot": "06:00",
+      "lateMinutes": 736
+    }
+  },
+  "demand": {
+    "impressions": 0,
+    "position": null,
+    "report": {
+      "path": "audits/search-demand.md",
+      "measured": "2026-11-29",
+      "windowStart": "2026-08-29",
+      "windowEnd": "2026-11-27",
+      "table": null
+    },
+    "row": null
+  },
+  "entry": {
+    "format": "article",
+    "route": "/blog/how-to-test-an-ai-hiring-tool-for-bias",
+    "path": "site/src/data/post/how-to-test-an-ai-hiring-tool-for-bias.md"
+  },
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_08900b3946546c08016b0c6bf3952487d2b346df3e184903ed",
+  "published": {
+    "callIndex": 4
+  },
+  "calls": [
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0153c5289d9fcf9d016b0c6be2c82087d28f9267c46cf79b3b",
+      "requestDigest": "98e35fb1520e26be463f810cda29a6584beec219b509c7ecf0189422a09fbd4d",
+      "tokens": {
+        "input": 1646,
+        "output": 98
+      },
+      "costUsd": 0.002136,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_03c0f5fb8b9b4fa8016b0c6be5665087d28f38886016eb962a",
+      "requestDigest": "264aecb3eda22ac5219adf5167145530b0ab646eefc7730659b1fc8005adedf2",
+      "tokens": {
+        "input": 1710,
+        "output": 103
+      },
+      "costUsd": 0.002225,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_09a5ddf30c04539d016b0c6be80cbc87d2a6047ed17b83e7d6",
+      "requestDigest": "2c0a5c5c06ce9e0d88cb761653652206bcc0b6cb5d286f02a23a7e335db072e8",
+      "tokens": {
+        "input": 1642,
+        "output": 177
+      },
+      "costUsd": 0.002527,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0e2e583c7ce32aab016b0c6bebf6d487d298b349fa6501df89",
+      "requestDigest": "a0ffc60a89ea78d2dc2510382c1cfc381fb3dc1e430ff03f76664e6af0deaae2",
+      "tokens": {
+        "input": 1704,
+        "output": 183
+      },
+      "costUsd": 0.002619,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "draft",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_08900b3946546c08016b0c6bf3952487d2b346df3e184903ed",
+      "requestDigest": "98cafdec100ef247251261d544d95f87c20a17193f1ba342a2ce5f02c5cba004",
+      "tokens": {
+        "input": 11017,
+        "output": 4021
+      },
+      "costUsd": 0.031122,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    }
+  ],
+  "totals": {
+    "tokens": {
+      "input": 17719,
+      "output": 4582
+    },
+    "costUsd": 0.040629
+  },
+  "ledger": "audits/autowriter/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json",
+  "modelChecks": [
+    {
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "model": "gpt-6.1-terra",
+      "shutdownDate": null,
+      "note": null
+    }
+  ],
+  "prompt": {
+    "digest": "f0e119caad788ed16fe0cfd57ff763568f7e331ace0e77d8bde49b36edde46db",
+    "schemaDigest": "31c64a5409d38870844e23d70c1bb720deab7b0640d7e9e9f87ad50c402c2856",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "7983e72318b2701ef667d48ce7fff71de6bc58227340fa77be86897b066bb2f5"
+      },
+      {
+        "path": "site/.agents/skills/write-copy.md",
+        "sha256": "5ee2bdcc9ac92bc807008346f0df968492d19d486fc353d600641e46cc768ed3"
+      },
+      {
+        "path": "site/.agents/skills/write-for-humans.md",
+        "sha256": "ade73f7620f39a2c4cfa0a8580fe19b813489f6838baad5d82f84c187dbe0e28"
+      },
+      {
+        "path": "site/.agents/skills/place-a-new-text.md",
+        "sha256": "58fa70499845183ae128d2ee14aec8732de857f4b4582ae08ef02ce56996a0f1"
+      },
+      {
+        "path": "site/.agents/skills/add-collection-entry.md",
+        "sha256": "1e291e4336807e99144f2a63cfd94220707c1c99d9084f960e26799cbf12fde8"
+      },
+      {
+        "path": "site/src/content.config.ts",
+        "sha256": "bfb02303381d779e9551eb07526273d9ebecba36e6d2abda5692ac878241e479"
+      },
+      {
+        "path": "docs/CONTENT-GATE.md",
+        "sha256": "64bfe780e4efa67970d3d0ba3f5611f18b39e9d17180bb877919feb6fde68e11"
+      },
+      {
+        "path": "docs/SEMANTIC-CORE.md",
+        "sha256": "aa2ff8f8610f52ca9bd8f5bd017a9a4c7c5fdbb062ad03da65c34313f44fcec8"
+      },
+      {
+        "path": "site/banned-phrases.json",
+        "sha256": "7edefc6e7dfa3c7a1601691322d542c68cb4524ecdcb9774af338c0a1ff774e0"
+      },
+      {
+        "path": "site/controlled-words.json",
+        "sha256": "b57e51a3dff47269f22540e158a551c1a3525a114ae889da95a8f7c243cfa1e6"
+      },
+      {
+        "path": "site/content-facts.json",
+        "sha256": "fa8a7e9e73dee42365666f2b7785c9a990f3f48c6e4c46758d5f173ee248585c"
+      },
+      {
+        "path": "audits/sentence-band.json",
+        "sha256": "41166c0fa3cf3e30edd38a1d34df8dfd080a148b9a11688922a84e4cd867d37d"
+      },
+      {
+        "path": "audits/entry-length.json",
+        "sha256": "335b319f574303048377660b1031639d0c0684e99ba8a07f86043b8c9347df1e"
+      },
+      {
+        "path": "audits/routes.json",
+        "sha256": "6a153bb83d14ca47c516eafd35fac1ca72c38518a0e8eff19e0333b05ecbe0b1"
+      },
+      {
+        "path": "site/src/data/tags.mjs",
+        "sha256": "f64e24db8dca1c487b003c3d3cac0b30d8f5290ec8ab26b658c8b3abf574a4cc"
+      }
+    ]
+  },
+  "tree": {
+    "parent": "88f1079e29ed4dd665f3faea4e88f21db5de3fd3",
+    "fingerprint": "ff7cccdce0f6b7d53fe51eace9aa35e3706bb31159882a82a5a942e6a7c8327e"
+  },
+  "claimTable": [],
+  "band": {
+    "measuredOn": "2026-11-10",
+    "limits": {
+      "format": "article",
+      "threshold": 12,
+      "justBelowFrom": 8,
+      "minimumSentences": 8,
+      "medianFloor": 10,
+      "medianCeiling": 15,
+      "belowThresholdCap": 0.5779,
+      "justBelowCap": 0.2907
+    },
+    "measured": {
+      "format": "article",
+      "sentences": 128,
+      "median": 15,
+      "shareBelowThreshold": 0.1641,
+      "shareJustBelow": 0.1641,
+      "threshold": 12
+    }
+  },
+  "files": [
+    "audits/autowriter/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json",
+    "audits/autowriter/claims/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json",
+    "audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-ai-vendor-assessment-questionnaire-template.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-assign-an-owner-to-each-ai-tool.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-audit-employee-compliance-with-ai-usage-rules.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-decide-which-employee-data-can-be-used-in-ai-tools.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-let-customers-appeal-ai-assisted-decisions.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-negotiate-ai-vendor-data-use-terms.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-rank-ai-use-cases-by-risk.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-run-a-quarterly-ai-tool-access-review.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-set-ai-chat-retention-rules.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-test-an-ai-hiring-tool-for-bias.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-named-person-responsible-for-ai-risk-in-vendor-procurement.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-when-should-a-business-disclose-ai-use-to-customers.json",
+    "audits/phase-4.7/dispositions/routes.json",
+    "audits/routes.json",
+    "audits/spend-report.md",
+    "docs/SEMANTIC-CORE.md",
+    "site/content-facts.json",
+    "site/src/data/post/how-to-test-an-ai-hiring-tool-for-bias.md"
+  ],
+  "gates": [
+    {
+      "name": "semantic-core",
+      "exit": 0
+    },
+    {
+      "name": "gate:registers",
+      "exit": 0
+    },
+    {
+      "name": "gate:editorial",
+      "exit": 0
+    },
+    {
+      "name": "gate:content",
+      "exit": 0
+    },
+    {
+      "name": "gate:human",
+      "exit": 0
+    },
+    {
+      "name": "gate:machine",
+      "exit": 0
+    }
+  ]
+}
