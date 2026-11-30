@@ -35,7 +35,7 @@ import {
   webPageNode,
   websiteNode,
 } from '~/utils/jsonld.mjs';
-import { neighbourPosts, relatedPosts } from '~/utils/post-neighbors.mjs';
+import { postPageProps } from '~/utils/post-neighbors.mjs';
 import { readingTime } from '~/utils/reading-time.mjs';
 import { countWords } from '~/utils/content-rules.mjs';
 import { lastmod } from '~/utils/lastmod.mjs';
@@ -46,20 +46,7 @@ import { pageExists } from '~/utils/page-exists.mjs';
 
 export const getStaticPaths: GetStaticPaths = async () => {
   const posts = await getCollection('post', isPublished);
-  const byCategory = new Map<string, CollectionEntry<'post'>[]>();
-  for (const post of posts) {
-    const list = byCategory.get(post.data.category) ?? [];
-    list.push(post);
-    byCategory.set(post.data.category, list);
-  }
-  return posts.map((post) => {
-    const categoryPosts = byCategory.get(post.data.category) ?? [];
-    const { previous, next } = neighbourPosts(categoryPosts, post.id);
-    return {
-      params: { id: post.id },
-      props: { post, previous, next, related: relatedPosts(categoryPosts, post.id) },
-    };
-  });
+  return postPageProps(posts).map((props: Props) => ({ params: { id: props.post.id }, props }));
 };
 
 interface Props {

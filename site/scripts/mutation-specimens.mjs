@@ -17,6 +17,7 @@ import { linkRotSpecimens } from './link-rot-specimens.mjs';
 import { paginatedCopySpecimens } from './paginated-copy-specimens.mjs';
 import { partitionSpecimens } from './partition-specimens.mjs';
 import { pressSpecimens } from './press-specimens.mjs';
+import { relatedBlockSpecimens } from './related-block-specimens.mjs';
 import { REGISTERS_BEGIN } from './registers.mjs';
 import { scheduleSpecimens } from './schedule-specimens.mjs';
 import { FIRST_QUERY_BUDGET_BYTES } from './search-budget.mjs';
@@ -716,6 +717,7 @@ export const SPECIMENS = {
   ...engineSpecimens({ editFile, removeFile }),
   ...jsonldSpecimens({ editFile, moveAside }),
   ...paginatedCopySpecimens({ addUntrackedFile, editFile }),
+  ...relatedBlockSpecimens({ editFile }),
   ...partitionSpecimens({ editFile, removeFile, addFile }),
   ...unattendedSpecimens({ editFile, removeFile }),
   ...paritySpecimens({ editFile, removeFile }),
