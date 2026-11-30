@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "slug": "how-to-set-success-metrics-for-an-ai-project",
+  "title": "How to set success metrics for an AI project",
+  "format": "article",
+  "query": "how to set success metrics for an ai project",
+  "demand": {
+    "impressions": 0,
+    "position": null
+  },
+  "origin": "category",
+  "category": "operating-model",
+  "catchUp": {
+    "slot": "06:00",
+    "lateMinutes": 178
+  },
+  "runId": "46386021580-1",
+  "status": "claimed",
+  "claimedAt": "2026-11-30T08:58:49.489Z",
+  "expiresAt": "2026-12-14T08:58:49.489Z"
+}
