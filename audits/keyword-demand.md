@@ -1,8 +1,8 @@
 # Keyword demand: what Bing Webmaster Tools measured
 
-Generated-from: 9c78a91
+Generated-from: 2ff34f5f
 
-Measured: 2026-11-23
+Measured: 2026-11-30
 
 Market: country us, language en-US
 
