@@ -51,3 +51,10 @@ does not stand in for, and replacing a search link with a real source means dele
 Add the `site/content-facts.json` row (content-gate.md), rebuild, run Half A, then the judge
 panel. Machine surfaces update at build time (machine-interfaces.md); no interface is
 hand-edited.
+
+A new post needs no sentence written to link it. Its category's Keep reading block lists the eight newest other
+posts and the post that follows each one in publication order (`relatedPosts` in `site/src/utils/post-neighbors.mjs`),
+so every indexable post is a card in another post's body at any category size and `gate:orphans` cannot refuse a
+post for having been pushed out of a window. `npm run test:related` proves it, and `scripts/related-block-specimens.mjs`
+plants the three ways to lose it for `npm run test:smoke`. A category with one indexable post is the one case it
+cannot cover: the gate names that page.
