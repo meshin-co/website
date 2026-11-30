@@ -6,23 +6,47 @@
   "attempts": [],
   "spend": {
     "tokens": {
-      "input": 10182,
-      "output": 891
+      "input": 21220,
+      "output": 4719
     },
-    "costUsd": 0.014637
+    "costUsd": 0.044815
   },
   "verdict": {
-    "state": "open",
-    "reason": null,
-    "decidedAt": null
+    "state": "escalated",
+    "reason": "Autowriter pull request #226: the gate's findings cannot be repaired by rewriting the entry, or the rewrite could not be made to pass the repair's own checks",
+    "decidedAt": "2026-11-30T09:22:28.721Z"
   },
-  "escalations": [],
+  "escalations": [
+    {
+      "id": "esc-1",
+      "kind": "unrepairable",
+      "title": "Autowriter pull request #226: the gate's findings cannot be repaired by rewriting the entry, or the rewrite could not be made to pass the repair's own checks",
+      "detail": "The repair of pull request #226 ended as unrepairable: the gate's findings cannot be repaired by rewriting the entry, or the rewrite could not be made to pass the repair's own checks.\nStop: refused at gate:orphans (chrome-only on /blog/ai-readiness-assessment-template-for-smb)\nRepair run: https://github.com/meshin-co/website/actions/runs/46389029142\nPull request: https://github.com/meshin-co/website/pull/226",
+      "stop": "refused",
+      "gate": "gate:orphans",
+      "rule": "chrome-only",
+      "subject": "/blog/ai-readiness-assessment-template-for-smb",
+      "ciRun": 46387470104,
+      "measuredMain": "2ff34f5fe5bcef1a6e8534b07695baedbf848956",
+      "raisedAt": "2026-11-30T09:22:27.992Z",
+      "receipts": [
+        {
+          "channel": "issue",
+          "attemptedAt": "2026-11-30T09:22:27.992Z",
+          "delivered": true,
+          "status": 201,
+          "issue": 227,
+          "error": null
+        }
+      ]
+    }
+  ],
   "generation": {
     "tokens": {
-      "input": 10182,
-      "output": 891
+      "input": 21220,
+      "output": 4719
     },
-    "costUsd": 0.014637
+    "costUsd": 0.044815
   },
   "refusals": [
     {
@@ -240,6 +264,15 @@
       "reason": "same-subject",
       "against": "/blog/how-to-decide-which-employee-data-can-be-used-in-ai-tools",
       "detail": "the topic \"How to investigate an AI data leak\" repeats /blog/how-to-decide-which-employee-data-can-be-used-in-ai-tools (\"How to decide which employee data can be used in AI tools\"): its subject shares ai, data, 2 of the 4 stems of the smaller one, a containment of 0.50 against the threshold of 0.5"
+    }
+  ],
+  "remeasures": [
+    {
+      "at": "2026-11-30T17:05:14.610Z",
+      "gate": "gate:orphans",
+      "measuredMain": "2ff34f5fe5bcef1a6e8534b07695baedbf848956",
+      "mainSha": "215091c613b819d2e22cce1234b6ca7457f55d98",
+      "result": "reproduced"
     }
   ]
 }

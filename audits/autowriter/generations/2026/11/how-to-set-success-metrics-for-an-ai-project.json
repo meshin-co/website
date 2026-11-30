@@ -1,0 +1,351 @@
+{
+  "schema": 1,
+  "slug": "how-to-set-success-metrics-for-an-ai-project",
+  "runId": "46386021580-1",
+  "generatedAt": "2026-11-30T09:06:29.787Z",
+  "claim": {
+    "title": "How to set success metrics for an AI project",
+    "query": "how to set success metrics for an ai project",
+    "origin": "category",
+    "category": "operating-model",
+    "catchUp": {
+      "slot": "06:00",
+      "lateMinutes": 178
+    }
+  },
+  "demand": {
+    "impressions": 0,
+    "position": null,
+    "report": {
+      "path": "audits/search-demand.md",
+      "measured": "2026-11-30",
+      "windowStart": "2026-08-30",
+      "windowEnd": "2026-11-28",
+      "table": null
+    },
+    "row": null
+  },
+  "entry": {
+    "format": "article",
+    "route": "/blog/how-to-set-success-metrics-for-an-ai-project",
+    "path": "site/src/data/post/how-to-set-success-metrics-for-an-ai-project.md"
+  },
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_03c07df35c378ada016b0d3af3ea7487d0b42519cc66ff18bf",
+  "published": {
+    "callIndex": 6
+  },
+  "calls": [
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_03b12ef8665dc41a016b0d3acb2c5887d0a59b294b247e9995",
+      "requestDigest": "c4fd120f9d058a4474ad08cddd5878575f06dc45cec71cc1c175381d801f5b54",
+      "tokens": {
+        "input": 1668,
+        "output": 166
+      },
+      "costUsd": 0.002498,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0997c7412aba64c4016b0d3ad2ca7c87d0b4bdfb81391b110a",
+      "requestDigest": "72428df7ad7d30e7ba309c653f714ad6e29c173b768e388b95731f9f025ea4df",
+      "tokens": {
+        "input": 1724,
+        "output": 104
+      },
+      "costUsd": 0.002244,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_00c90cbbc93247b9016b0d3ad7acf487d091ed738e440a312a",
+      "requestDigest": "ae70141f124ce3f245c39d346b892f73e3582a0e62dfed0781acb129705ef581",
+      "tokens": {
+        "input": 1664,
+        "output": 138
+      },
+      "costUsd": 0.002354,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_03fc7566b631c150016b0d3adcc96c87d08d7f7e2a613f573f",
+      "requestDigest": "b55af12e5dc226a27a894a3c09983286cb858c0888b371a5a51d203819f74f54",
+      "tokens": {
+        "input": 1722,
+        "output": 189
+      },
+      "costUsd": 0.002667,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_035fd0e22583944f016b0d3ae474a087d0b5197b752421f667",
+      "requestDigest": "17941076d38c0ad9564a030efaa3c7e63ae9025050c0f2c516131ffc466c9ba1",
+      "tokens": {
+        "input": 1672,
+        "output": 158
+      },
+      "costUsd": 0.002462,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0d211755a4513129016b0d3aea62a087d09913646c765c5884",
+      "requestDigest": "35aafbb927550f89844cf5cf8e47057b7911b23bf7d81ae18ce4953a483590bc",
+      "tokens": {
+        "input": 1732,
+        "output": 136
+      },
+      "costUsd": 0.002412,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "draft",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_03c07df35c378ada016b0d3af3ea7487d0b42519cc66ff18bf",
+      "requestDigest": "ac2ee62b95830b3014bdafe59ef9e18ba2af2ee5e9792e2ca801e81414fcb078",
+      "tokens": {
+        "input": 11038,
+        "output": 3828
+      },
+      "costUsd": 0.030178,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    }
+  ],
+  "totals": {
+    "tokens": {
+      "input": 21220,
+      "output": 4719
+    },
+    "costUsd": 0.044815
+  },
+  "ledger": "audits/autowriter/2026/11/how-to-set-success-metrics-for-an-ai-project.json",
+  "modelChecks": [
+    {
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "model": "gpt-6.1-terra",
+      "shutdownDate": null,
+      "note": null
+    }
+  ],
+  "prompt": {
+    "digest": "32feeb2addeef8f40d0c36e3355ba8cf2de7277e4c6f1c636ae045bdc7d524a0",
+    "schemaDigest": "31c64a5409d38870844e23d70c1bb720deab7b0640d7e9e9f87ad50c402c2856",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "7983e72318b2701ef667d48ce7fff71de6bc58227340fa77be86897b066bb2f5"
+      },
+      {
+        "path": "site/.agents/skills/write-copy.md",
+        "sha256": "5ee2bdcc9ac92bc807008346f0df968492d19d486fc353d600641e46cc768ed3"
+      },
+      {
+        "path": "site/.agents/skills/write-for-humans.md",
+        "sha256": "ade73f7620f39a2c4cfa0a8580fe19b813489f6838baad5d82f84c187dbe0e28"
+      },
+      {
+        "path": "site/.agents/skills/place-a-new-text.md",
+        "sha256": "58fa70499845183ae128d2ee14aec8732de857f4b4582ae08ef02ce56996a0f1"
+      },
+      {
+        "path": "site/.agents/skills/add-collection-entry.md",
+        "sha256": "1e291e4336807e99144f2a63cfd94220707c1c99d9084f960e26799cbf12fde8"
+      },
+      {
+        "path": "site/src/content.config.ts",
+        "sha256": "bfb02303381d779e9551eb07526273d9ebecba36e6d2abda5692ac878241e479"
+      },
+      {
+        "path": "docs/CONTENT-GATE.md",
+        "sha256": "64bfe780e4efa67970d3d0ba3f5611f18b39e9d17180bb877919feb6fde68e11"
+      },
+      {
+        "path": "docs/SEMANTIC-CORE.md",
+        "sha256": "9bd330e5d842aa3b53ffa7c46d9684c29611dba7843bb53433b3106ed0724f3b"
+      },
+      {
+        "path": "site/banned-phrases.json",
+        "sha256": "7edefc6e7dfa3c7a1601691322d542c68cb4524ecdcb9774af338c0a1ff774e0"
+      },
+      {
+        "path": "site/controlled-words.json",
+        "sha256": "b57e51a3dff47269f22540e158a551c1a3525a114ae889da95a8f7c243cfa1e6"
+      },
+      {
+        "path": "site/content-facts.json",
+        "sha256": "38e9e50a7ac04cc6e9a0bf78f0201dba70d4e08d7e15d68d531403987b512d72"
+      },
+      {
+        "path": "audits/sentence-band.json",
+        "sha256": "41166c0fa3cf3e30edd38a1d34df8dfd080a148b9a11688922a84e4cd867d37d"
+      },
+      {
+        "path": "audits/entry-length.json",
+        "sha256": "335b319f574303048377660b1031639d0c0684e99ba8a07f86043b8c9347df1e"
+      },
+      {
+        "path": "audits/routes.json",
+        "sha256": "75276f8a7ae597be32cdcdf6a955ced2cc2923d13b1062c2712051afb151d98f"
+      },
+      {
+        "path": "site/src/data/tags.mjs",
+        "sha256": "f64e24db8dca1c487b003c3d3cac0b30d8f5290ec8ab26b658c8b3abf574a4cc"
+      }
+    ]
+  },
+  "tree": {
+    "parent": "2ff34f5fe5bcef1a6e8534b07695baedbf848956",
+    "fingerprint": "bac41095c4d71edff86af33b34cd22d2d0fb1ca8f9113e6cd91bc5a10af94e1a"
+  },
+  "claimTable": [
+    {
+      "sentence": "Do not let a single combined score conceal a failed limit.",
+      "marker": "own-reading",
+      "source": null,
+      "span": null
+    },
+    {
+      "sentence": "A change in resolution time alone cannot establish which factor caused it.",
+      "marker": "own-reading",
+      "source": null,
+      "span": null
+    },
+    {
+      "sentence": "Separate capacity released from cash saved.",
+      "marker": "own-reading",
+      "source": null,
+      "span": null
+    }
+  ],
+  "band": {
+    "measuredOn": "2026-11-10",
+    "limits": {
+      "format": "article",
+      "threshold": 12,
+      "justBelowFrom": 8,
+      "minimumSentences": 8,
+      "medianFloor": 10,
+      "medianCeiling": 15,
+      "belowThresholdCap": 0.5779,
+      "justBelowCap": 0.2907
+    },
+    "measured": {
+      "format": "article",
+      "sentences": 124,
+      "median": 15,
+      "shareBelowThreshold": 0.2662,
+      "shareJustBelow": 0.2017,
+      "threshold": 12
+    }
+  },
+  "files": [
+    "audits/autowriter/2026/11/how-to-set-success-metrics-for-an-ai-project.json",
+    "audits/autowriter/claims/2026/11/how-to-set-success-metrics-for-an-ai-project.json",
+    "audits/autowriter/generations/2026/11/how-to-set-success-metrics-for-an-ai-project.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-ai-readiness-assessment-template-for-smb.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-allocate-shared-ai-tool-costs-across-departments.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-assign-roles-and-escalation-paths-for-ai-incidents.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-create-an-ai-training-plan-by-employee-role.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-prioritize-competing-ai-project-requests.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-retire-an-ai-tool-when-its-vendor-contract-ends.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-review-ai-generated-customer-support-replies.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-review-ai-vendor-model-updates-after-deployment.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-set-success-metrics-for-an-ai-project.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-set-up-an-ai-steering-committee.json",
+    "audits/phase-4.7/dispositions/ai-operating-model-mcp-resources.json",
+    "audits/phase-4.7/dispositions/articles-telemetry.json",
+    "audits/phase-4.7/dispositions/routes.json",
+    "audits/routes.json",
+    "audits/spend-report.md",
+    "docs/SEMANTIC-CORE.md",
+    "site/content-facts.json",
+    "site/src/data/post/how-to-set-success-metrics-for-an-ai-project.md"
+  ],
+  "gates": [
+    {
+      "name": "semantic-core",
+      "exit": 0
+    },
+    {
+      "name": "gate:registers",
+      "exit": 0
+    },
+    {
+      "name": "gate:editorial",
+      "exit": 0
+    },
+    {
+      "name": "gate:content",
+      "exit": 0
+    },
+    {
+      "name": "gate:human",
+      "exit": 0
+    },
+    {
+      "name": "gate:machine",
+      "exit": 0
+    }
+  ]
+}
