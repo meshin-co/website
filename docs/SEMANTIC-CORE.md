@@ -75,7 +75,7 @@ title `{spec name} specification {version} — meshin.co` · meta: what the vers
 | `/spec/evals-baseline`     | evals-baseline specification     | evals-baseline specification — meshin.co     | Every published version of the evals-baseline specification, and the address to cite for each.                                                         | evals-baseline specification     | 23    | ✓       |
 | `/spec/evals-baseline/1.0` | evals-baseline specification 1.0 | evals-baseline specification 1.0 — meshin.co | The evals-baseline specification 1.0 says what a regression in an agent evaluation is, and defines the baseline file, the findings and the exit codes. | evals-baseline specification 1.0 | 26    | ✓       |
 
-### article (50)
+### article (51)
 
 title `{short answer sentence} — meshin.co` · meta: the shortAnswer sentence, uncut · body intent: problem → mechanism → fix → takeaways
 
@@ -121,6 +121,7 @@ title `{short answer sentence} — meshin.co` · meta: the shortAnswer sentence,
 | `/blog/how-to-sandbox-ai-agent-code-execution`                     | how to sandbox ai agent code execution                     | How to sandbox AI agent code execution — meshin.co                     | Learn how to sandbox AI agent code execution with isolated runtimes, restricted access, output checks, and tests.                                     | How to sandbox AI agent code execution                     | 32    | ✓       |
 | `/blog/how-to-set-a-per-task-spending-limit-for-an-ai-agent`       | how to set a per-task spending limit for an ai agent       | How to set a per-task spending limit for an AI agent — meshin.co       | Set and enforce an AI agent's task budget with cost reservations, shared limits, clear failure rules, and reconciliation.                             | How to set a per-task spending limit for an AI agent       | 32    | ✓       |
 | `/blog/how-to-set-ai-chat-retention-rules`                         | how to set ai chat retention rules                         | How to set AI chat retention rules — meshin.co                         | Learn how to set AI chat retention rules by mapping copies, choosing periods, configuring deletion and testing vendor handling.                       | How to set AI chat retention rules                         | 32    | ✓       |
+| `/blog/how-to-set-success-metrics-for-an-ai-project`               | how to set success metrics for an ai project               | How to set success metrics for an AI project — meshin.co               | Set AI project success metrics that connect business outcomes, quality, cost, adoption and risk to a clear decision.                                  | How to set success metrics for an AI project               | 32    | ✓       |
 | `/blog/how-to-set-up-an-ai-steering-committee`                     | how to set up an ai steering committee                     | How to set up an AI steering committee — meshin.co                     | Learn how to set up an AI steering committee with clear decision rights, named owners, and a route for urgent issues.                                 | How to set up an AI steering committee                     | 32    | ✓       |
 | `/blog/how-to-stop-ai-agents-getting-stuck-in-loops`               | how to stop ai agents getting stuck in loops               | How to stop AI agents getting stuck in loops — meshin.co               | How to stop AI agents getting stuck in loops: enforce shared limits, check progress and use safe retries.                                             | How to stop AI agents getting stuck in loops               | 34    | ✓       |
 | `/blog/how-to-test-an-ai-hiring-tool-for-bias`                     | how to test an ai hiring tool for bias                     | How to test an AI hiring tool for bias — meshin.co                     | Test an AI hiring tool by comparing selection outcomes, checking data quality, and investigating gaps before use.                                     | How to test an AI hiring tool for bias                     | 31    | ✓       |
@@ -141,7 +142,7 @@ title `{category name} — meshin.co` · meta: what the category covers, scoped 
 | `/blog/category/agentic-architecture` | agentic architecture articles | Agentic architecture articles — meshin.co | Articles on agentic architecture for production: evals in CI, tracing, cost ceilings and a rollback path for agent systems.                             | Agentic architecture articles | 24    | ✓       |
 | `/blog/category/executive`            | ai for boards                 | AI for boards — meshin.co                 | AI for boards is accountability, not literacy: what you are on the hook for, what to ask for in writing, and what not to ask for.                       | AI for boards                 | 23    | ✓       |
 | `/blog/category/governance`           | ai governance articles        | AI governance articles — meshin.co        | Articles on AI governance for companies of 30 to 300 people: the register, acceptable use policy, data classification and a named owner.                | AI governance articles        | 24    | ✓       |
-| `/blog/category/operating-model`      | ai operating model articles   | AI operating model articles — meshin.co   | Articles on the operating model for AI work in companies of 30 to 300 people: who chooses, who reviews, who runs it. The glossary holds the definition. | AI operating model articles   | 23    | ✓       |
+| `/blog/category/operating-model`      | ai operating model articles   | AI operating model articles — meshin.co   | Articles on the operating model for AI work in companies of 30 to 300 people: who chooses, who reviews, who runs it. The glossary holds the definition. | AI operating model articles   | 24    | ✓       |
 
 ### tag-index (1)
 
@@ -473,7 +474,7 @@ One owning route per entity. The mention count is inbound references from other 
 | AI governance                  | `/glossary/ai-governance`                  | 71           |
 | AI impact assessment           | `/glossary/ai-impact-assessment`           | 3            |
 | AI management system           | `/glossary/ai-management-system`           | 7            |
-| AI operating model             | `/glossary/ai-operating-model`             | 32           |
+| AI operating model             | `/glossary/ai-operating-model`             | 34           |
 | AI register                    | `/glossary/ai-register`                    | 54           |
 | Conformity assessment          | `/glossary/conformity-assessment`          | 5            |
 | Data classification            | `/glossary/data-classification`            | 22           |

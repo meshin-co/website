@@ -1,0 +1,14 @@
+[
+  {
+    "target": "src/data/post/how-to-set-success-metrics-for-an-ai-project.md",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/11/how-to-set-success-metrics-for-an-ai-project.json on 2026-11-30. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/11/how-to-set-success-metrics-for-an-ai-project.json.",
+    "digest": "885b4ad06057"
+  },
+  {
+    "target": "/blog/how-to-set-success-metrics-for-an-ai-project",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/11/how-to-set-success-metrics-for-an-ai-project.json on 2026-11-30. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/11/how-to-set-success-metrics-for-an-ai-project.json.",
+    "digest": "b998c12b28f4"
+  }
+]
