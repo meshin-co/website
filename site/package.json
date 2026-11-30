@@ -89,6 +89,7 @@
     "start": "astro dev",
     "test": "node --test \"scripts/*.test.mjs\" \"scripts/fixtures/*.test.mjs\" \"src/utils/*.test.mjs\" \"src/data/*.test.mjs\"",
     "test:llms": "node --test src/utils/llms-collections.test.mjs",
+    "test:related": "node --test src/utils/post-neighbors.test.mjs scripts/related-block-displacement.test.mjs",
     "test:smoke": "node scripts/mutation-smoke.mjs",
     "watch:pr": "node scripts/pr-watch.mjs",
     "write:entry": "node --env-file-if-exists=.env scripts/write-entry.mjs"

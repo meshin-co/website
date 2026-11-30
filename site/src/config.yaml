@@ -62,8 +62,5 @@ apps:
       robots:
         index: true
 
-    isRelatedPostsEnabled: true
-    relatedPostsCount: 8
-
 ui:
   theme: 'system'
