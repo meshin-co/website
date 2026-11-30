@@ -46,7 +46,7 @@ import { pageExists } from '~/utils/page-exists.mjs';
 
 export const getStaticPaths: GetStaticPaths = async () => {
   const posts = await getCollection('post', isPublished);
-  return postPageProps(posts).map((props) => ({ params: { id: props.post.id }, props }));
+  return postPageProps(posts).map((props: Props) => ({ params: { id: props.post.id }, props }));
 };
 
 interface Props {
