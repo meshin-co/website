@@ -1,21 +1,21 @@
 # Spend report: what writing each entry cost
 
-Generated-from: c6c5c477
-Generated-at: 2026-11-30T08:59:28.101Z
+Generated-from: ad5e0e64
+Generated-at: 2026-11-30T21:18:23.544Z
 
 ## This month
 
-2026-11 so far: 3.145156 USD spent of the 25.00 USD monthly ceiling, 21.854844 USD left.
+2026-11 so far: 3.149719 USD spent of the 25.00 USD monthly ceiling, 21.850281 USD left.
 
-The figure is the spend of the UTC calendar month of 2026-11-30T08:59:28.101Z, the instant stamped in Generated-at. It counts the ledgers and records committed in this repository: every call they show, whether it wrote an entry, repaired one or ended with no entry. The ceiling job also counts the spend on branches that are not merged yet, so the figure it stops on can be higher. This file does not change at the turn of the month: after the last run it still says what 2026-11 had spent at that instant.
+The figure is the spend of the UTC calendar month of 2026-11-30T21:18:23.544Z, the instant stamped in Generated-at. It counts the ledgers and records committed in this repository: every call they show, whether it wrote an entry, repaired one or ended with no entry. The ceiling job also counts the spend on branches that are not merged yet, so the figure it stops on can be higher. This file does not change at the turn of the month: after the last run it still says what 2026-11 had spent at that instant.
 
 | What was paid for               | Cost (USD) |
 | ------------------------------- | ---------- |
 | Writing calls of entries        | 2.531721   |
 | Repair calls                    | 0.00       |
 | Runs that ended with no entry   | 0.533207   |
-| Spend with no generation record | 0.080228   |
-| Everything paid for             | 3.145156   |
+| Spend with no generation record | 0.084791   |
+| Everything paid for             | 3.149719   |
 
 ## About this file
 
@@ -54,8 +54,8 @@ Every entry recorded: from 2026-11-03T05:36:35.954Z, the oldest record, through 
 | Writing calls of entries        | 2.531721   |
 | Repair calls                    | 0.00       |
 | Runs that ended with no entry   | 0.533207   |
-| Spend with no generation record | 0.080228   |
-| Everything paid for             | 3.145156   |
+| Spend with no generation record | 0.084791   |
+| Everything paid for             | 3.149719   |
 
 ## Every entry
 
@@ -116,13 +116,14 @@ The model and the two rates, in USD per million tokens, that each cost was compu
 
 ## Waiting for a record
 
-These ledgers have no generation record yet, and a claim that is still in force says one is expected: the run that holds the topic has not merged its entry. Together they cost 0.080228 USD, and the paid tables already count that spend under Spend with no generation record. Nothing is wrong and no person has to act: a line leaves this list when its record reaches the tree, and moves to Warnings if its claim lapses first.
+These ledgers have no generation record yet, and a claim that is still in force says one is expected: the run that holds the topic has not merged its entry. Together they cost 0.084791 USD, and the paid tables already count that spend under Spend with no generation record. Nothing is wrong and no person has to act: a line leaves this list when its record reaches the tree, and moves to Warnings if its claim lapses first.
 
 - how-to-approve-changes-to-ai-prompts-used-in-production: its ledger records a generation of 0.014167 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-12T08:25:24.113Z, so the record is still expected
 - how-to-approve-employee-requests-to-use-a-new-ai-tool: its ledger records a generation of 0.006194 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-11T19:11:31.365Z, so the record is still expected
 - how-to-configure-a-circuit-breaker-for-llm-api-failures: its ledger records a generation of 0.015949 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-04T10:29:13.638Z, so the record is still expected
 - how-to-redact-sensitive-data-from-llm-application-logs: its ledger records a generation of 0.018093 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-10T18:23:47.455Z, so the record is still expected
 - how-to-set-success-metrics-for-an-ai-project: its ledger records a generation of 0.014637 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-14T08:58:49.489Z, so the record is still expected
+- what-ai-controls-should-boards-ask-internal-audit-to-test: its ledger records a generation of 0.004563 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-14T21:18:12.641Z, so the record is still expected
 - who-should-sign-off-before-an-ai-system-goes-live: its ledger records a generation of 0.011188 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-12T16:49:32.372Z, so the record is still expected
 
 ## Notes
