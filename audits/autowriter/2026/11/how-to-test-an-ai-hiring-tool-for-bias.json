@@ -12,9 +12,9 @@
     "costUsd": 0.040629
   },
   "verdict": {
-    "state": "open",
+    "state": "merged",
     "reason": null,
-    "decidedAt": null
+    "decidedAt": "2026-11-30T06:23:14.991Z"
   },
   "escalations": [],
   "generation": {
@@ -229,5 +229,11 @@
       "against": "/glossary/ai-governance",
       "detail": "the query \"ai governance\" names the concept \"AI governance\", which the concept register of docs/SEMANTIC-CORE.md assigns to /glossary/ai-governance"
     }
-  ]
+  ],
+  "measurementDebt": {
+    "mergedCommit": "667cae6bcf7b607e165cb7d9b0e7c5edd6f78cd0",
+    "fingerprint": "bac41095c4d71edff86af33b34cd22d2d0fb1ca8f9113e6cd91bc5a10af94e1a",
+    "recordedAt": "2026-11-30T06:23:14.991Z",
+    "clear": "cd site && GATE_PHASE=<bucket> npm run gate:lh && GATE_PHASE=<bucket> npm run lh:record"
+  }
 }
