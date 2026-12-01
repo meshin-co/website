@@ -12,11 +12,35 @@
     "costUsd": 0.074572
   },
   "verdict": {
-    "state": "open",
-    "reason": null,
-    "decidedAt": null
+    "state": "escalated",
+    "reason": "Autowriter pull request #232: the gate's findings cannot be repaired by rewriting the entry, or the rewrite could not be made to pass the repair's own checks",
+    "decidedAt": "2026-12-01T20:19:24.040Z"
   },
-  "escalations": [],
+  "escalations": [
+    {
+      "id": "esc-1",
+      "kind": "unrepairable",
+      "title": "Autowriter pull request #232: the gate's findings cannot be repaired by rewriting the entry, or the rewrite could not be made to pass the repair's own checks",
+      "detail": "The repair of pull request #232 ended as unrepairable: the gate's findings cannot be repaired by rewriting the entry, or the rewrite could not be made to pass the repair's own checks.\nStop: refused at gate:orphans (chrome-only on /blog/ai-readiness-assessment-template-for-smb)\nRepair run: https://github.com/meshin-co/website/actions/runs/46735391526\nPull request: https://github.com/meshin-co/website/pull/232",
+      "stop": "refused",
+      "gate": "gate:orphans",
+      "rule": "chrome-only",
+      "subject": "/blog/ai-readiness-assessment-template-for-smb",
+      "ciRun": 46733446981,
+      "measuredMain": "3f67bf7764122696e554fd0316870a82f78a7dbc",
+      "raisedAt": "2026-12-01T20:19:23.299Z",
+      "receipts": [
+        {
+          "channel": "issue",
+          "attemptedAt": "2026-12-01T20:19:23.299Z",
+          "delivered": true,
+          "status": 201,
+          "issue": 233,
+          "error": null
+        }
+      ]
+    }
+  ],
   "generation": {
     "tokens": {
       "input": 35722,
