@@ -75,7 +75,7 @@ title `{spec name} specification {version} — meshin.co` · meta: what the vers
 | `/spec/evals-baseline`     | evals-baseline specification     | evals-baseline specification — meshin.co     | Every published version of the evals-baseline specification, and the address to cite for each.                                                         | evals-baseline specification     | 23    | ✓       |
 | `/spec/evals-baseline/1.0` | evals-baseline specification 1.0 | evals-baseline specification 1.0 — meshin.co | The evals-baseline specification 1.0 says what a regression in an agent evaluation is, and defines the baseline file, the findings and the exit codes. | evals-baseline specification 1.0 | 26    | ✓       |
 
-### article (50)
+### article (51)
 
 title `{short answer sentence} — meshin.co` · meta: the shortAnswer sentence, uncut · body intent: problem → mechanism → fix → takeaways
 
@@ -127,6 +127,7 @@ title `{short answer sentence} — meshin.co` · meta: the shortAnswer sentence,
 | `/blog/how-to-trace-ai-agent-tool-calls-in-production`             | how to trace ai agent tool calls in production             | How to trace AI agent tool calls in production — meshin.co             | Trace AI agent tool calls in production with linked spans, safe fields, retry handling and checks for missing evidence.                               | How to trace AI agent tool calls in production             | 32    | ✓       |
 | `/blog/multi-agent-reference-architecture-in-production`           | multi-agent reference architecture production              | Multi-agent reference architecture in production — meshin.co           | What the sources say about multi-agent systems in production: where vendors agree, where they split, and what the research did not find.              | Multi-agent reference architecture in production           | 41    | ✓       |
 | `/blog/named-person-responsible-for-ai-risk-in-vendor-procurement` | named person responsible for ai risk in vendor procurement | Named person responsible for AI risk in vendor procurement — meshin.co | How a named AI risk owner coordinates vendor review, records decisions, and answers customer procurement questions.                                   | Named person responsible for AI risk in vendor procurement | 36    | ✓       |
+| `/blog/what-ai-controls-should-boards-ask-internal-audit-to-test`  | what ai controls should boards ask internal audit to test  | What AI controls should boards ask internal audit to test? — meshin.co | A board-ready set of AI control tests, evidence requests and follow-up questions for internal audit.                                                  | What AI controls should boards ask internal audit to test? | 32    | ✓       |
 | `/blog/what-should-a-board-request-in-a-quarterly-ai-risk-report`  | what should a board request in a quarterly ai risk report  | What should a board request in a quarterly AI risk report? — meshin.co | What boards should request in a quarterly AI risk report, from material exposures and control evidence to incidents and decisions.                    | What should a board request in a quarterly AI risk report? | 31    | ✓       |
 | `/blog/when-should-a-business-disclose-ai-use-to-customers`        | when should a business disclose ai use to customers        | When should a business disclose AI use to customers? — meshin.co       | Decide when to tell customers about AI use, where to place the notice, and how to keep it accurate.                                                   | When should a business disclose AI use to customers?       | 32    | ✓       |
 | `/blog/which-ai-decisions-need-board-approval`                     | which ai decisions need board approval                     | Which AI decisions need board approval? — meshin.co                    | Decide which AI proposals need board approval, which management can approve, and what evidence directors should request.                              | Which AI decisions need board approval?                    | 34    | ✓       |
@@ -470,11 +471,11 @@ One owning route per entity. The mention count is inbound references from other 
 | Entity                         | Owned by                                   | Mentioned by |
 | ------------------------------ | ------------------------------------------ | ------------ |
 | Agentic workflow               | `/glossary/agentic-workflow`               | 15           |
-| AI governance                  | `/glossary/ai-governance`                  | 71           |
+| AI governance                  | `/glossary/ai-governance`                  | 72           |
 | AI impact assessment           | `/glossary/ai-impact-assessment`           | 3            |
 | AI management system           | `/glossary/ai-management-system`           | 7            |
-| AI operating model             | `/glossary/ai-operating-model`             | 32           |
-| AI register                    | `/glossary/ai-register`                    | 54           |
+| AI operating model             | `/glossary/ai-operating-model`             | 33           |
+| AI register                    | `/glossary/ai-register`                    | 55           |
 | Conformity assessment          | `/glossary/conformity-assessment`          | 5            |
 | Data classification            | `/glossary/data-classification`            | 22           |
 | DPIA                           | `/glossary/dpia`                           | 6            |

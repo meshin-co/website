@@ -1,0 +1,312 @@
+{
+  "schema": 1,
+  "slug": "what-ai-controls-should-boards-ask-internal-audit-to-test",
+  "runId": "46514815988-1",
+  "generatedAt": "2026-11-30T21:25:55.761Z",
+  "claim": {
+    "title": "What AI controls should boards ask internal audit to test?",
+    "query": "what ai controls should boards ask internal audit to test",
+    "origin": "category",
+    "category": "executive",
+    "catchUp": {
+      "slot": "15:00",
+      "lateMinutes": 378
+    }
+  },
+  "demand": {
+    "impressions": 0,
+    "position": null,
+    "report": {
+      "path": "audits/search-demand.md",
+      "measured": "2026-11-30",
+      "windowStart": "2026-08-30",
+      "windowEnd": "2026-11-28",
+      "table": null
+    },
+    "row": null
+  },
+  "entry": {
+    "format": "article",
+    "route": "/blog/what-ai-controls-should-boards-ask-internal-audit-to-test",
+    "path": "site/src/data/post/what-ai-controls-should-boards-ask-internal-audit-to-test.md"
+  },
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_03e4b30dff925793016b0de8a3287087d29d5a7070a15d7e08",
+  "published": {
+    "callIndex": 4
+  },
+  "calls": [
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0ca5b08377a31916016b0de81665f487d2b442fd27214c24d7",
+      "requestDigest": "baa0272792e33fa3f65f346a63f1de7668046d4a85a73775b55cb24a3d3024f8",
+      "tokens": {
+        "input": 1679,
+        "output": 117
+      },
+      "costUsd": 0.002264,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_067bc773d56821ce016b0de81a569887d28a83cd19b1016932",
+      "requestDigest": "6da5d581af924c33a2a19c83b50204bc3236ab9d8cc02d547a3b967ea1236a58",
+      "tokens": {
+        "input": 1739,
+        "output": 112
+      },
+      "costUsd": 0.002299,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "draft",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0eba9f8b98eca372016b0de82271f087d2bec6f9e832cd0de4",
+      "requestDigest": "0d0185145cb3aedfcc532338d5d7e539c2c6a60d1a436f11aadd194c7566c424",
+      "tokens": {
+        "input": 11053,
+        "output": 3568
+      },
+      "costUsd": 0.028893,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "correction",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0e7440497fc25340016b0de875404887d2be2e0e02b3bdc8da",
+      "requestDigest": "8e8f3003f9722bea3539ba05cc158ce16074119408f6fe958ed460626038f736",
+      "tokens": {
+        "input": 14103,
+        "output": 2976
+      },
+      "costUsd": 0.028983,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "correction",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_03e4b30dff925793016b0de8a3287087d29d5a7070a15d7e08",
+      "requestDigest": "d6514e74c809ce74e29395dcb02e0cc6a232c9ca7b8cd011bb0a53015033032f",
+      "tokens": {
+        "input": 17007,
+        "output": 2820
+      },
+      "costUsd": 0.031107,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    }
+  ],
+  "totals": {
+    "tokens": {
+      "input": 45581,
+      "output": 9593
+    },
+    "costUsd": 0.093546
+  },
+  "ledger": "audits/autowriter/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json",
+  "modelChecks": [
+    {
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "model": "gpt-6.1-terra",
+      "shutdownDate": null,
+      "note": null
+    }
+  ],
+  "prompt": {
+    "digest": "0fd5d446f7a0ccca97b445b506be447956f1934f6d08ebdf3bddf0a799366213",
+    "schemaDigest": "31c64a5409d38870844e23d70c1bb720deab7b0640d7e9e9f87ad50c402c2856",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "7983e72318b2701ef667d48ce7fff71de6bc58227340fa77be86897b066bb2f5"
+      },
+      {
+        "path": "site/.agents/skills/write-copy.md",
+        "sha256": "5ee2bdcc9ac92bc807008346f0df968492d19d486fc353d600641e46cc768ed3"
+      },
+      {
+        "path": "site/.agents/skills/write-for-humans.md",
+        "sha256": "ade73f7620f39a2c4cfa0a8580fe19b813489f6838baad5d82f84c187dbe0e28"
+      },
+      {
+        "path": "site/.agents/skills/place-a-new-text.md",
+        "sha256": "58fa70499845183ae128d2ee14aec8732de857f4b4582ae08ef02ce56996a0f1"
+      },
+      {
+        "path": "site/.agents/skills/add-collection-entry.md",
+        "sha256": "1e291e4336807e99144f2a63cfd94220707c1c99d9084f960e26799cbf12fde8"
+      },
+      {
+        "path": "site/src/content.config.ts",
+        "sha256": "bfb02303381d779e9551eb07526273d9ebecba36e6d2abda5692ac878241e479"
+      },
+      {
+        "path": "docs/CONTENT-GATE.md",
+        "sha256": "64bfe780e4efa67970d3d0ba3f5611f18b39e9d17180bb877919feb6fde68e11"
+      },
+      {
+        "path": "docs/SEMANTIC-CORE.md",
+        "sha256": "9bd330e5d842aa3b53ffa7c46d9684c29611dba7843bb53433b3106ed0724f3b"
+      },
+      {
+        "path": "site/banned-phrases.json",
+        "sha256": "7edefc6e7dfa3c7a1601691322d542c68cb4524ecdcb9774af338c0a1ff774e0"
+      },
+      {
+        "path": "site/controlled-words.json",
+        "sha256": "b57e51a3dff47269f22540e158a551c1a3525a114ae889da95a8f7c243cfa1e6"
+      },
+      {
+        "path": "site/content-facts.json",
+        "sha256": "38e9e50a7ac04cc6e9a0bf78f0201dba70d4e08d7e15d68d531403987b512d72"
+      },
+      {
+        "path": "audits/sentence-band.json",
+        "sha256": "41166c0fa3cf3e30edd38a1d34df8dfd080a148b9a11688922a84e4cd867d37d"
+      },
+      {
+        "path": "audits/entry-length.json",
+        "sha256": "335b319f574303048377660b1031639d0c0684e99ba8a07f86043b8c9347df1e"
+      },
+      {
+        "path": "audits/routes.json",
+        "sha256": "75276f8a7ae597be32cdcdf6a955ced2cc2923d13b1062c2712051afb151d98f"
+      },
+      {
+        "path": "site/src/data/tags.mjs",
+        "sha256": "f64e24db8dca1c487b003c3d3cac0b30d8f5290ec8ab26b658c8b3abf574a4cc"
+      }
+    ]
+  },
+  "tree": {
+    "parent": "7f3151753c1dd42ead44515f23df7a8f25de461a",
+    "fingerprint": "bac41095c4d71edff86af33b34cd22d2d0fb1ca8f9113e6cd91bc5a10af94e1a"
+  },
+  "claimTable": [
+    {
+      "sentence": "Boards should ask internal audit to test AI controls against live uses and their actual risks.",
+      "marker": "own-reading",
+      "source": null,
+      "span": null
+    },
+    {
+      "sentence": "A small sample can expose a failure, but a clean sample does not prove every transaction was sound.",
+      "marker": "own-reading",
+      "source": null,
+      "span": null
+    },
+    {
+      "sentence": "A management statement that the work is complete should start the retest, not close the finding by itself.",
+      "marker": "own-reading",
+      "source": null,
+      "span": null
+    }
+  ],
+  "band": {
+    "measuredOn": "2026-11-10",
+    "limits": {
+      "format": "article",
+      "threshold": 12,
+      "justBelowFrom": 8,
+      "minimumSentences": 8,
+      "medianFloor": 10,
+      "medianCeiling": 15,
+      "belowThresholdCap": 0.5779,
+      "justBelowCap": 0.2907
+    },
+    "measured": {
+      "format": "article",
+      "sentences": 108,
+      "median": 14,
+      "shareBelowThreshold": 0.0371,
+      "shareJustBelow": 0.0371,
+      "threshold": 12
+    }
+  },
+  "files": [
+    "audits/autowriter/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json",
+    "audits/autowriter/claims/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json",
+    "audits/autowriter/generations/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-ai-readiness-scorecard-five-drivers.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-board-memo-ai-strategy-one-page.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-build-vs-buy-ai-3-year-tco.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-fractional-caio-pricing.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-can-boards-verify-ai-cost-savings.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-should-boards-divide-ai-oversight-among-committees.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-should-boards-run-an-ai-incident-tabletop-exercise.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-what-ai-controls-should-boards-ask-internal-audit-to-test.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-what-should-a-board-request-in-a-quarterly-ai-risk-report.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-which-ai-decisions-need-board-approval.json",
+    "audits/phase-4.7/dispositions/ai-operating-model-mcp-resources.json",
+    "audits/phase-4.7/dispositions/routes.json",
+    "audits/routes.json",
+    "audits/spend-report.md",
+    "docs/SEMANTIC-CORE.md",
+    "site/content-facts.json",
+    "site/src/data/post/what-ai-controls-should-boards-ask-internal-audit-to-test.md"
+  ],
+  "gates": [
+    {
+      "name": "semantic-core",
+      "exit": 0
+    },
+    {
+      "name": "gate:registers",
+      "exit": 0
+    },
+    {
+      "name": "gate:editorial",
+      "exit": 0
+    },
+    {
+      "name": "gate:content",
+      "exit": 0
+    },
+    {
+      "name": "gate:human",
+      "exit": 0
+    },
+    {
+      "name": "gate:machine",
+      "exit": 0
+    }
+  ]
+}
