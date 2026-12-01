@@ -1,0 +1,370 @@
+{
+  "schema": 1,
+  "slug": "how-to-resolve-disagreements-over-ai-project-risk",
+  "runId": "46731503911-1",
+  "generatedAt": "2026-12-01T20:03:50.031Z",
+  "claim": {
+    "title": "How to resolve disagreements over AI project risk",
+    "query": "how to resolve disagreements over ai project risk",
+    "origin": "category",
+    "category": "operating-model",
+    "catchUp": {
+      "slot": "15:00",
+      "lateMinutes": 295
+    }
+  },
+  "demand": {
+    "impressions": 0,
+    "position": null,
+    "report": {
+      "path": "audits/search-demand.md",
+      "measured": "2026-12-01",
+      "windowStart": "2026-08-31",
+      "windowEnd": "2026-11-29",
+      "table": null
+    },
+    "row": null
+  },
+  "entry": {
+    "format": "article",
+    "route": "/blog/how-to-resolve-disagreements-over-ai-project-risk",
+    "path": "site/src/data/post/how-to-resolve-disagreements-over-ai-project-risk.md"
+  },
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_0f8de0ecd93b3def016b0f26cef30c87d0a18b00b1caa992d1",
+  "published": {
+    "callIndex": 7
+  },
+  "calls": [
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_058c79d1afa03c9d016b0f264fc20087d0acf09fcbde69d42d",
+      "requestDigest": "a9e6a7b9fce5cb716ac3a5b57e4387752ea9d2afbe37617d6ed94efac1837ae9",
+      "tokens": {
+        "input": 1712,
+        "output": 99
+      },
+      "costUsd": 0.002207,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0974cd84d707821a016b0f26537c9887d099eaa6bbde2d2097",
+      "requestDigest": "72997a5f111082a1480d80b62e2777d9288122322eb368c89bd2968af15e3bf4",
+      "tokens": {
+        "input": 1766,
+        "output": 116
+      },
+      "costUsd": 0.002346,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0cec9667ba0256bf016b0f26589ef487d0926a50e0a4e980c6",
+      "requestDigest": "b08dc547e5b519162d6a91d6b766d3f30fed726e9fa5e9f6abb37971f886777e",
+      "tokens": {
+        "input": 1708,
+        "output": 123
+      },
+      "costUsd": 0.002323,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_00c7197e7c6e8a1c016b0f265d085487d0bf4564653de2d976",
+      "requestDigest": "6fc4d2456a648167c679513034f6d8a497cf8966a0be6a2d3ce4eecee8314951",
+      "tokens": {
+        "input": 1770,
+        "output": 111
+      },
+      "costUsd": 0.002325,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0cfd491c9a4ba55a016b0f26613f2487d080ce47b463774c29",
+      "requestDigest": "19b59dfa531d6d39019150ae1e076e626ca17279bbbaac02292b6c9b77c79c5e",
+      "tokens": {
+        "input": 1716,
+        "output": 164
+      },
+      "costUsd": 0.002536,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0df02b41b6e8c29a016b0f2667197887d0ac6e2e1f2535e5c9",
+      "requestDigest": "647f48f0981631bc878701d07aef102764a4a5b33072287f9903f039b426d919",
+      "tokens": {
+        "input": 1780,
+        "output": 158
+      },
+      "costUsd": 0.00257,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "draft",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_03a827e8bdda6713016b0f2670274887d09265aab775938723",
+      "requestDigest": "0058700227fca37093080797627ddd9bc2ee3b5f114ebb088e22f921af95316e",
+      "tokens": {
+        "input": 11052,
+        "output": 3807
+      },
+      "costUsd": 0.030087,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "correction",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0f8de0ecd93b3def016b0f26cef30c87d0a18b00b1caa992d1",
+      "requestDigest": "70507d64c0ea002298dc0ce3d945f547e4afdc4b7afa971a3778cc046768402b",
+      "tokens": {
+        "input": 14218,
+        "output": 3192
+      },
+      "costUsd": 0.030178,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    }
+  ],
+  "totals": {
+    "tokens": {
+      "input": 35722,
+      "output": 7770
+    },
+    "costUsd": 0.074572
+  },
+  "ledger": "audits/autowriter/2026/12/how-to-resolve-disagreements-over-ai-project-risk.json",
+  "modelChecks": [
+    {
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "model": "gpt-6.1-terra",
+      "shutdownDate": null,
+      "note": null
+    }
+  ],
+  "prompt": {
+    "digest": "ac3a77835ce8dc84a4b807e0e94c6dffeda55ab8dc2ac3e953057651f6dc9c4f",
+    "schemaDigest": "31c64a5409d38870844e23d70c1bb720deab7b0640d7e9e9f87ad50c402c2856",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "7983e72318b2701ef667d48ce7fff71de6bc58227340fa77be86897b066bb2f5"
+      },
+      {
+        "path": "site/.agents/skills/write-copy.md",
+        "sha256": "5ee2bdcc9ac92bc807008346f0df968492d19d486fc353d600641e46cc768ed3"
+      },
+      {
+        "path": "site/.agents/skills/write-for-humans.md",
+        "sha256": "ade73f7620f39a2c4cfa0a8580fe19b813489f6838baad5d82f84c187dbe0e28"
+      },
+      {
+        "path": "site/.agents/skills/place-a-new-text.md",
+        "sha256": "58fa70499845183ae128d2ee14aec8732de857f4b4582ae08ef02ce56996a0f1"
+      },
+      {
+        "path": "site/.agents/skills/add-collection-entry.md",
+        "sha256": "1e291e4336807e99144f2a63cfd94220707c1c99d9084f960e26799cbf12fde8"
+      },
+      {
+        "path": "site/src/content.config.ts",
+        "sha256": "bfb02303381d779e9551eb07526273d9ebecba36e6d2abda5692ac878241e479"
+      },
+      {
+        "path": "docs/CONTENT-GATE.md",
+        "sha256": "64bfe780e4efa67970d3d0ba3f5611f18b39e9d17180bb877919feb6fde68e11"
+      },
+      {
+        "path": "docs/SEMANTIC-CORE.md",
+        "sha256": "cda4ed0ea7f1ba71e1e5b8d57a1cb61d5028c0e9b92a7b28ef5bc4d149ea482a"
+      },
+      {
+        "path": "site/banned-phrases.json",
+        "sha256": "7edefc6e7dfa3c7a1601691322d542c68cb4524ecdcb9774af338c0a1ff774e0"
+      },
+      {
+        "path": "site/controlled-words.json",
+        "sha256": "b57e51a3dff47269f22540e158a551c1a3525a114ae889da95a8f7c243cfa1e6"
+      },
+      {
+        "path": "site/content-facts.json",
+        "sha256": "355ea0c69cc5f7cd421dd30ca304e71fbd30285a77615e7934659b19a4265b73"
+      },
+      {
+        "path": "audits/sentence-band.json",
+        "sha256": "41166c0fa3cf3e30edd38a1d34df8dfd080a148b9a11688922a84e4cd867d37d"
+      },
+      {
+        "path": "audits/entry-length.json",
+        "sha256": "335b319f574303048377660b1031639d0c0684e99ba8a07f86043b8c9347df1e"
+      },
+      {
+        "path": "audits/routes.json",
+        "sha256": "15b1d9334afe4ff1e1b1b4a5328059f629291863fa332e3d77f62c1bab5aee97"
+      },
+      {
+        "path": "site/src/data/tags.mjs",
+        "sha256": "f64e24db8dca1c487b003c3d3cac0b30d8f5290ec8ab26b658c8b3abf574a4cc"
+      }
+    ]
+  },
+  "tree": {
+    "parent": "3f67bf7764122696e554fd0316870a82f78a7dbc",
+    "fingerprint": "a781c85357dbd716c601e0a9ba661ffe1101ab8684dda67076e90e8d1b832a5b"
+  },
+  "claimTable": [
+    {
+      "sentence": "Choose evidence that speaks to the disputed assumption, not just evidence that is easy to collect.",
+      "marker": "own-reading",
+      "source": null,
+      "span": null
+    },
+    {
+      "sentence": "A narrow test is useful only if the team can enforce its boundaries.",
+      "marker": "own-reading",
+      "source": null,
+      "span": null
+    },
+    {
+      "sentence": "A written decision helps the team follow through, but it does not make an unfunded control work.",
+      "marker": "own-reading",
+      "source": null,
+      "span": null
+    }
+  ],
+  "band": {
+    "measuredOn": "2026-11-10",
+    "limits": {
+      "format": "article",
+      "threshold": 12,
+      "justBelowFrom": 8,
+      "minimumSentences": 8,
+      "medianFloor": 10,
+      "medianCeiling": 15,
+      "belowThresholdCap": 0.5779,
+      "justBelowCap": 0.2907
+    },
+    "measured": {
+      "format": "article",
+      "sentences": 129,
+      "median": 15,
+      "shareBelowThreshold": 0.2481,
+      "shareJustBelow": 0.2016,
+      "threshold": 12
+    }
+  },
+  "files": [
+    "audits/autowriter/2026/12/how-to-resolve-disagreements-over-ai-project-risk.json",
+    "audits/autowriter/claims/2026/12/how-to-resolve-disagreements-over-ai-project-risk.json",
+    "audits/autowriter/generations/2026/12/how-to-resolve-disagreements-over-ai-project-risk.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-ai-readiness-assessment-template-for-smb.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-allocate-shared-ai-tool-costs-across-departments.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-assign-roles-and-escalation-paths-for-ai-incidents.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-create-an-ai-training-plan-by-employee-role.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-prioritize-competing-ai-project-requests.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-retire-an-ai-tool-when-its-vendor-contract-ends.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-review-ai-generated-customer-support-replies.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-review-ai-vendor-model-updates-after-deployment.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-set-up-an-ai-steering-committee.json",
+    "audits/phase-4.7/dispositions/2026/12/generated-how-to-resolve-disagreements-over-ai-project-risk.json",
+    "audits/phase-4.7/dispositions/ai-operating-model-mcp-resources.json",
+    "audits/phase-4.7/dispositions/articles-telemetry.json",
+    "audits/phase-4.7/dispositions/routes.json",
+    "audits/routes.json",
+    "audits/spend-report.md",
+    "docs/SEMANTIC-CORE.md",
+    "site/content-facts.json",
+    "site/src/data/post/how-to-resolve-disagreements-over-ai-project-risk.md"
+  ],
+  "gates": [
+    {
+      "name": "semantic-core",
+      "exit": 0
+    },
+    {
+      "name": "gate:registers",
+      "exit": 0
+    },
+    {
+      "name": "gate:editorial",
+      "exit": 0
+    },
+    {
+      "name": "gate:content",
+      "exit": 0
+    },
+    {
+      "name": "gate:human",
+      "exit": 0
+    },
+    {
+      "name": "gate:machine",
+      "exit": 0
+    }
+  ]
+}
