@@ -1,0 +1,334 @@
+{
+  "schema": 1,
+  "slug": "how-to-replay-failed-ai-agent-runs",
+  "runId": "46639167193-1",
+  "generatedAt": "2026-12-01T11:50:29.880Z",
+  "claim": {
+    "title": "How to replay failed AI agent runs",
+    "query": "how to replay failed ai agent runs",
+    "origin": "category",
+    "category": "agentic-architecture",
+    "catchUp": {
+      "slot": "06:00",
+      "lateMinutes": 345
+    }
+  },
+  "demand": {
+    "impressions": 0,
+    "position": null,
+    "report": {
+      "path": "audits/search-demand.md",
+      "measured": "2026-12-01",
+      "windowStart": "2026-08-31",
+      "windowEnd": "2026-11-29",
+      "table": null
+    },
+    "row": null
+  },
+  "entry": {
+    "format": "article",
+    "route": "/blog/how-to-replay-failed-ai-agent-runs",
+    "path": "site/src/data/post/how-to-replay-failed-ai-agent-runs.md"
+  },
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_0b2eafa2477675c6016b0eb36ef22887d190724bbee10240f2",
+  "published": {
+    "callIndex": 6
+  },
+  "calls": [
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0fde059afa495b44016b0eb34f959087d1abb067c0a6db5696",
+      "requestDigest": "5fb64cb56a9fe004a26898ebbeec37eca91ff2a800e5f615081e885953833983",
+      "tokens": {
+        "input": 1703,
+        "output": 131
+      },
+      "costUsd": 0.002358,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_08f1658bb6219557016b0eb35495c887d1a6bc3e2aae8a2526",
+      "requestDigest": "fd57c110994a135bbdae191858f304a8a9a07308976b91058870d32616292757",
+      "tokens": {
+        "input": 1757,
+        "output": 85
+      },
+      "costUsd": 0.002182,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_052db7776f6ff7b7016b0eb358e97487d197471e8efed29d6d",
+      "requestDigest": "1649f3daef197f64d0b748190fbb25bc850ecbb6ebdda6b51769486372403457",
+      "tokens": {
+        "input": 1699,
+        "output": 103
+      },
+      "costUsd": 0.002214,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0aac99a3f16c94ad016b0eb35dabb487d192175619a01874d8",
+      "requestDigest": "894fada41fdf7c0413be9d54fe51deb1fde525b8da43d2ff58e34a2b34c8343e",
+      "tokens": {
+        "input": 1765,
+        "output": 166
+      },
+      "costUsd": 0.002595,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_01d095ef6e2fc0a1016b0eb363d34087d1b9a207ce259dbea6",
+      "requestDigest": "ddb56bb9f42a9c9ece2d6554a48d16fb97ba8f9befe2d8fd037a3f3823eb048d",
+      "tokens": {
+        "input": 1700,
+        "output": 90
+      },
+      "costUsd": 0.00215,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_036e456125179983016b0eb36725dc87d1a26b938d536fe9ca",
+      "requestDigest": "68b2cda5e7dd24da9f39aa2283fcfb8c56fe9299b7ecdc284c99d7c69568b54e",
+      "tokens": {
+        "input": 1758,
+        "output": 100
+      },
+      "costUsd": 0.002258,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "draft",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0b2eafa2477675c6016b0eb36ef22887d190724bbee10240f2",
+      "requestDigest": "dcb3d2d331a3570ce915296e5fffd859a728b75be88d84e577d0c3d8c56c0862",
+      "tokens": {
+        "input": 11047,
+        "output": 3174
+      },
+      "costUsd": 0.026917,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    }
+  ],
+  "totals": {
+    "tokens": {
+      "input": 21429,
+      "output": 3849
+    },
+    "costUsd": 0.040674
+  },
+  "ledger": "audits/autowriter/2026/12/how-to-replay-failed-ai-agent-runs.json",
+  "modelChecks": [
+    {
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "model": "gpt-6.1-terra",
+      "shutdownDate": null,
+      "note": null
+    }
+  ],
+  "prompt": {
+    "digest": "09409fdc2049e70ec8e119841caa178a9cdd0776f2cc925d74605388c00e0753",
+    "schemaDigest": "31c64a5409d38870844e23d70c1bb720deab7b0640d7e9e9f87ad50c402c2856",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "7983e72318b2701ef667d48ce7fff71de6bc58227340fa77be86897b066bb2f5"
+      },
+      {
+        "path": "site/.agents/skills/write-copy.md",
+        "sha256": "5ee2bdcc9ac92bc807008346f0df968492d19d486fc353d600641e46cc768ed3"
+      },
+      {
+        "path": "site/.agents/skills/write-for-humans.md",
+        "sha256": "ade73f7620f39a2c4cfa0a8580fe19b813489f6838baad5d82f84c187dbe0e28"
+      },
+      {
+        "path": "site/.agents/skills/place-a-new-text.md",
+        "sha256": "58fa70499845183ae128d2ee14aec8732de857f4b4582ae08ef02ce56996a0f1"
+      },
+      {
+        "path": "site/.agents/skills/add-collection-entry.md",
+        "sha256": "1e291e4336807e99144f2a63cfd94220707c1c99d9084f960e26799cbf12fde8"
+      },
+      {
+        "path": "site/src/content.config.ts",
+        "sha256": "bfb02303381d779e9551eb07526273d9ebecba36e6d2abda5692ac878241e479"
+      },
+      {
+        "path": "docs/CONTENT-GATE.md",
+        "sha256": "64bfe780e4efa67970d3d0ba3f5611f18b39e9d17180bb877919feb6fde68e11"
+      },
+      {
+        "path": "docs/SEMANTIC-CORE.md",
+        "sha256": "cda4ed0ea7f1ba71e1e5b8d57a1cb61d5028c0e9b92a7b28ef5bc4d149ea482a"
+      },
+      {
+        "path": "site/banned-phrases.json",
+        "sha256": "7edefc6e7dfa3c7a1601691322d542c68cb4524ecdcb9774af338c0a1ff774e0"
+      },
+      {
+        "path": "site/controlled-words.json",
+        "sha256": "b57e51a3dff47269f22540e158a551c1a3525a114ae889da95a8f7c243cfa1e6"
+      },
+      {
+        "path": "site/content-facts.json",
+        "sha256": "355ea0c69cc5f7cd421dd30ca304e71fbd30285a77615e7934659b19a4265b73"
+      },
+      {
+        "path": "audits/sentence-band.json",
+        "sha256": "41166c0fa3cf3e30edd38a1d34df8dfd080a148b9a11688922a84e4cd867d37d"
+      },
+      {
+        "path": "audits/entry-length.json",
+        "sha256": "335b319f574303048377660b1031639d0c0684e99ba8a07f86043b8c9347df1e"
+      },
+      {
+        "path": "audits/routes.json",
+        "sha256": "15b1d9334afe4ff1e1b1b4a5328059f629291863fa332e3d77f62c1bab5aee97"
+      },
+      {
+        "path": "site/src/data/tags.mjs",
+        "sha256": "f64e24db8dca1c487b003c3d3cac0b30d8f5290ec8ab26b658c8b3abf574a4cc"
+      }
+    ]
+  },
+  "tree": {
+    "parent": "08fe7a5b4b679b9448b1d2097b8cab7c921db345",
+    "fingerprint": "a781c85357dbd716c601e0a9ba661ffe1101ab8684dda67076e90e8d1b832a5b"
+  },
+  "claimTable": [],
+  "band": {
+    "measuredOn": "2026-11-10",
+    "limits": {
+      "format": "article",
+      "threshold": 12,
+      "justBelowFrom": 8,
+      "minimumSentences": 8,
+      "medianFloor": 10,
+      "medianCeiling": 15,
+      "belowThresholdCap": 0.5779,
+      "justBelowCap": 0.2907
+    },
+    "measured": {
+      "format": "article",
+      "sentences": 131,
+      "median": 13,
+      "shareBelowThreshold": 0.2749,
+      "shareJustBelow": 0.1985,
+      "threshold": 12
+    }
+  },
+  "files": [
+    "audits/autowriter/2026/12/how-to-replay-failed-ai-agent-runs.json",
+    "audits/autowriter/claims/2026/12/how-to-replay-failed-ai-agent-runs.json",
+    "audits/autowriter/generations/2026/12/how-to-replay-failed-ai-agent-runs.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-deploy-ai-agent-updates-with-canary-releases.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-load-test-an-ai-agent-before-launch.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-pause-and-resume-long-running-ai-agents.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-prevent-duplicate-ai-agent-actions-on-retries.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-require-approval-for-ai-agent-payments.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-roll-back-an-ai-agent-deployment.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-rotate-ai-agent-credentials-without-downtime.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-run-an-ai-agent-in-shadow-mode.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-sandbox-ai-agent-code-execution.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-set-a-per-task-spending-limit-for-an-ai-agent.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-stop-ai-agents-getting-stuck-in-loops.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-trace-ai-agent-tool-calls-in-production.json",
+    "audits/phase-4.7/dispositions/2026/12/generated-how-to-replay-failed-ai-agent-runs.json",
+    "audits/phase-4.7/dispositions/ai-operating-model-mcp-resources.json",
+    "audits/phase-4.7/dispositions/routes.json",
+    "audits/routes.json",
+    "audits/spend-report.md",
+    "docs/SEMANTIC-CORE.md",
+    "site/content-facts.json",
+    "site/src/data/post/how-to-replay-failed-ai-agent-runs.md"
+  ],
+  "gates": [
+    {
+      "name": "semantic-core",
+      "exit": 0
+    },
+    {
+      "name": "gate:registers",
+      "exit": 0
+    },
+    {
+      "name": "gate:editorial",
+      "exit": 0
+    },
+    {
+      "name": "gate:content",
+      "exit": 0
+    },
+    {
+      "name": "gate:human",
+      "exit": 0
+    },
+    {
+      "name": "gate:machine",
+      "exit": 0
+    }
+  ]
+}

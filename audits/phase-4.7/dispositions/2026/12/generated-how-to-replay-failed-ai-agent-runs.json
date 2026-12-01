@@ -1,0 +1,14 @@
+[
+  {
+    "target": "src/data/post/how-to-replay-failed-ai-agent-runs.md",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/12/how-to-replay-failed-ai-agent-runs.json on 2026-12-01. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/12/how-to-replay-failed-ai-agent-runs.json.",
+    "digest": "854050436df0"
+  },
+  {
+    "target": "/blog/how-to-replay-failed-ai-agent-runs",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/12/how-to-replay-failed-ai-agent-runs.json on 2026-12-01. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/12/how-to-replay-failed-ai-agent-runs.json.",
+    "digest": "416717bd2bc7"
+  }
+]
