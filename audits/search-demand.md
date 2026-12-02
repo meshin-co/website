@@ -1,8 +1,8 @@
 # Search demand: what Search Console measured
 
-Generated-from: 123d5e9d
+Generated-from: 3f67bf77
 
-Measured: 2026-12-01 (window 2026-08-31 to 2026-11-29)
+Measured: 2026-12-02 (window 2026-09-01 to 2026-11-30)
 
 Property: sc-domain:meshin.co
 
