@@ -1,0 +1,14 @@
+[
+  {
+    "target": "src/data/post/how-to-resolve-disagreements-over-ai-project-risk.md",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/12/how-to-resolve-disagreements-over-ai-project-risk.json on 2026-12-01. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/12/how-to-resolve-disagreements-over-ai-project-risk.json.",
+    "digest": "90cdbfbd46e1"
+  },
+  {
+    "target": "/blog/how-to-resolve-disagreements-over-ai-project-risk",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/12/how-to-resolve-disagreements-over-ai-project-risk.json on 2026-12-01. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/12/how-to-resolve-disagreements-over-ai-project-risk.json.",
+    "digest": "b6e329af8dce"
+  }
+]

@@ -75,7 +75,7 @@ title `{spec name} specification {version} — meshin.co` · meta: what the vers
 | `/spec/evals-baseline`     | evals-baseline specification     | evals-baseline specification — meshin.co     | Every published version of the evals-baseline specification, and the address to cite for each.                                                         | evals-baseline specification     | 23    | ✓       |
 | `/spec/evals-baseline/1.0` | evals-baseline specification 1.0 | evals-baseline specification 1.0 — meshin.co | The evals-baseline specification 1.0 says what a regression in an agent evaluation is, and defines the baseline file, the findings and the exit codes. | evals-baseline specification 1.0 | 26    | ✓       |
 
-### article (51)
+### article (52)
 
 title `{short answer sentence} — meshin.co` · meta: the shortAnswer sentence, uncut · body intent: problem → mechanism → fix → takeaways
 
@@ -111,6 +111,7 @@ title `{short answer sentence} — meshin.co` · meta: the shortAnswer sentence,
 | `/blog/how-to-prioritize-competing-ai-project-requests`            | how to prioritize competing ai project requests            | How to prioritize competing AI project requests — meshin.co            | How to prioritize competing AI project requests using a common intake, risk checks and delivery capacity.                                             | How to prioritize competing AI project requests            | 32    | ✓       |
 | `/blog/how-to-rank-ai-use-cases-by-risk`                           | how to rank ai use cases by risk                           | How to rank AI use cases by risk — meshin.co                           | How to rank AI use cases by risk using potential harm, likelihood, control evidence and uncertainty.                                                  | How to rank AI use cases by risk                           | 33    | ✓       |
 | `/blog/how-to-require-approval-for-ai-agent-payments`              | how to require approval for ai agent payments              | How to require approval for AI agent payments — meshin.co              | See how to require approval for AI agent payments with a human review gate before money is sent.                                                      | How to require approval for AI agent payments              | 32    | ✓       |
+| `/blog/how-to-resolve-disagreements-over-ai-project-risk`          | how to resolve disagreements over ai project risk          | How to resolve disagreements over AI project risk — meshin.co          | See how to resolve disagreements over AI project risk using shared evidence, clear authority and a written decision.                                  | How to resolve disagreements over AI project risk          | 33    | ✓       |
 | `/blog/how-to-retire-an-ai-tool-when-its-vendor-contract-ends`     | how to retire an ai tool when its vendor contract ends     | How to retire an AI tool when its vendor contract ends — meshin.co     | Learn how to retire an AI tool when its vendor contract ends, from preserving records and planning the cutover to checking deletion.                  | How to retire an AI tool when its vendor contract ends     | 31    | ✓       |
 | `/blog/how-to-review-ai-generated-customer-support-replies`        | how to review ai-generated customer support replies        | How to review AI-generated customer support replies — meshin.co        | Set a practical review process for AI-generated support replies, from checking account facts to handling risky drafts and improving future reviews.   | How to review AI-generated customer support replies        | 32    | ✓       |
 | `/blog/how-to-review-ai-vendor-model-updates-after-deployment`     | how to review ai vendor model updates after deployment     | How to review AI vendor model updates after deployment — meshin.co     | Learn how to review AI vendor model updates after deployment with paired tests, release decisions and a fallback plan.                                | How to review AI vendor model updates after deployment     | 33    | ✓       |
@@ -142,7 +143,7 @@ title `{category name} — meshin.co` · meta: what the category covers, scoped 
 | `/blog/category/agentic-architecture` | agentic architecture articles | Agentic architecture articles — meshin.co | Articles on agentic architecture for production: evals in CI, tracing, cost ceilings and a rollback path for agent systems.                             | Agentic architecture articles | 24    | ✓       |
 | `/blog/category/executive`            | ai for boards                 | AI for boards — meshin.co                 | AI for boards is accountability, not literacy: what you are on the hook for, what to ask for in writing, and what not to ask for.                       | AI for boards                 | 23    | ✓       |
 | `/blog/category/governance`           | ai governance articles        | AI governance articles — meshin.co        | Articles on AI governance for companies of 30 to 300 people: the register, acceptable use policy, data classification and a named owner.                | AI governance articles        | 24    | ✓       |
-| `/blog/category/operating-model`      | ai operating model articles   | AI operating model articles — meshin.co   | Articles on the operating model for AI work in companies of 30 to 300 people: who chooses, who reviews, who runs it. The glossary holds the definition. | AI operating model articles   | 23    | ✓       |
+| `/blog/category/operating-model`      | ai operating model articles   | AI operating model articles — meshin.co   | Articles on the operating model for AI work in companies of 30 to 300 people: who chooses, who reviews, who runs it. The glossary holds the definition. | AI operating model articles   | 24    | ✓       |
 
 ### tag-index (1)
 
@@ -471,11 +472,11 @@ One owning route per entity. The mention count is inbound references from other 
 | Entity                         | Owned by                                   | Mentioned by |
 | ------------------------------ | ------------------------------------------ | ------------ |
 | Agentic workflow               | `/glossary/agentic-workflow`               | 15           |
-| AI governance                  | `/glossary/ai-governance`                  | 72           |
+| AI governance                  | `/glossary/ai-governance`                  | 73           |
 | AI impact assessment           | `/glossary/ai-impact-assessment`           | 3            |
 | AI management system           | `/glossary/ai-management-system`           | 7            |
-| AI operating model             | `/glossary/ai-operating-model`             | 33           |
-| AI register                    | `/glossary/ai-register`                    | 55           |
+| AI operating model             | `/glossary/ai-operating-model`             | 35           |
+| AI register                    | `/glossary/ai-register`                    | 56           |
 | Conformity assessment          | `/glossary/conformity-assessment`          | 5            |
 | Data classification            | `/glossary/data-classification`            | 22           |
 | DPIA                           | `/glossary/dpia`                           | 6            |
