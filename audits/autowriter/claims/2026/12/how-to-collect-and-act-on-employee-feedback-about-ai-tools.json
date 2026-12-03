@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "slug": "how-to-collect-and-act-on-employee-feedback-about-ai-tools",
+  "title": "How to collect and act on employee feedback about AI tools",
+  "format": "article",
+  "query": "how to collect and act on employee feedback about ai tools",
+  "demand": {
+    "impressions": 0,
+    "position": null
+  },
+  "origin": "category",
+  "category": "operating-model",
+  "catchUp": {
+    "slot": "06:00",
+    "lateMinutes": 362
+  },
+  "runId": "47101263557-1",
+  "status": "claimed",
+  "claimedAt": "2026-12-03T12:02:11.651Z",
+  "expiresAt": "2026-12-17T12:02:11.651Z"
+}
