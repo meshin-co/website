@@ -75,7 +75,7 @@ title `{spec name} specification {version} — meshin.co` · meta: what the vers
 | `/spec/evals-baseline`     | evals-baseline specification     | evals-baseline specification — meshin.co     | Every published version of the evals-baseline specification, and the address to cite for each.                                                         | evals-baseline specification     | 23    | ✓       |
 | `/spec/evals-baseline/1.0` | evals-baseline specification 1.0 | evals-baseline specification 1.0 — meshin.co | The evals-baseline specification 1.0 says what a regression in an agent evaluation is, and defines the baseline file, the findings and the exit codes. | evals-baseline specification 1.0 | 26    | ✓       |
 
-### article (51)
+### article (52)
 
 title `{short answer sentence} — meshin.co` · meta: the shortAnswer sentence, uncut · body intent: problem → mechanism → fix → takeaways
 
@@ -100,6 +100,7 @@ title `{short answer sentence} — meshin.co` · meta: the shortAnswer sentence,
 | `/blog/how-to-audit-employee-compliance-with-ai-usage-rules`       | how to audit employee compliance with ai usage rules       | How to audit employee compliance with AI usage rules — meshin.co       | Audit employee AI use against workplace rules with a practical sampling plan, proportionate evidence and a clear process for fixing gaps.             | How to audit employee compliance with AI usage rules       | 34    | ✓       |
 | `/blog/how-to-build-an-ai-system-register-in-a-week`               | ai system register                                         | How to build an AI system register in a week — meshin.co               | A step-by-step way to build an AI system register in a week without buying a tool, so a security reviewer gets the document they ask for first.       | How to build an AI system register in a week               | 34    | ✓       |
 | `/blog/how-to-choose-an-ai-operating-model-for-a-mid-size-company` | ai operating model for mid-size company                    | How to choose an AI operating model for a mid-size company — meshin.co | How to choose an operating model for AI work in a mid-size company, starting from what the law requires and what the evidence supports.               | How to choose an AI operating model for a mid-size company | 41    | ✓       |
+| `/blog/how-to-collect-and-act-on-employee-feedback-about-ai-tools` | how to collect and act on employee feedback about ai tools | How to collect and act on employee feedback about AI tools — meshin.co | Learn how to collect and act on employee feedback about AI tools, protect sensitive reports, and make decisions staff can see.                        | How to collect and act on employee feedback about AI tools | 32    | ✓       |
 | `/blog/how-to-create-an-ai-training-plan-by-employee-role`         | how to create an ai training plan by employee role         | How to create an AI training plan by employee role — meshin.co         | Learn how to create an AI training plan by employee role, with exercises, checks, and clear ownership.                                                | How to create an AI training plan by employee role         | 35    | ✓       |
 | `/blog/how-to-decide-which-employee-data-can-be-used-in-ai-tools`  | how to decide which employee data can be used in ai tools  | How to decide which employee data can be used in AI tools — meshin.co  | How to decide which employee data can be used in AI tools depends on the task, the fields, vendor terms and approval controls.                        | How to decide which employee data can be used in AI tools  | 32    | ✓       |
 | `/blog/how-to-deploy-ai-agent-updates-with-canary-releases`        | how to deploy ai agent updates with canary releases        | How to deploy AI agent updates with canary releases — meshin.co        | Learn how to deploy AI agent updates with canary releases, including cohort selection, live checks and rollback.                                      | How to deploy AI agent updates with canary releases        | 31    | ✓       |
@@ -142,7 +143,7 @@ title `{category name} — meshin.co` · meta: what the category covers, scoped 
 | `/blog/category/agentic-architecture` | agentic architecture articles | Agentic architecture articles — meshin.co | Articles on agentic architecture for production: evals in CI, tracing, cost ceilings and a rollback path for agent systems.                             | Agentic architecture articles | 24    | ✓       |
 | `/blog/category/executive`            | ai for boards                 | AI for boards — meshin.co                 | AI for boards is accountability, not literacy: what you are on the hook for, what to ask for in writing, and what not to ask for.                       | AI for boards                 | 23    | ✓       |
 | `/blog/category/governance`           | ai governance articles        | AI governance articles — meshin.co        | Articles on AI governance for companies of 30 to 300 people: the register, acceptable use policy, data classification and a named owner.                | AI governance articles        | 24    | ✓       |
-| `/blog/category/operating-model`      | ai operating model articles   | AI operating model articles — meshin.co   | Articles on the operating model for AI work in companies of 30 to 300 people: who chooses, who reviews, who runs it. The glossary holds the definition. | AI operating model articles   | 23    | ✓       |
+| `/blog/category/operating-model`      | ai operating model articles   | AI operating model articles — meshin.co   | Articles on the operating model for AI work in companies of 30 to 300 people: who chooses, who reviews, who runs it. The glossary holds the definition. | AI operating model articles   | 24    | ✓       |
 
 ### tag-index (1)
 
@@ -471,10 +472,10 @@ One owning route per entity. The mention count is inbound references from other 
 | Entity                         | Owned by                                   | Mentioned by |
 | ------------------------------ | ------------------------------------------ | ------------ |
 | Agentic workflow               | `/glossary/agentic-workflow`               | 15           |
-| AI governance                  | `/glossary/ai-governance`                  | 72           |
+| AI governance                  | `/glossary/ai-governance`                  | 73           |
 | AI impact assessment           | `/glossary/ai-impact-assessment`           | 3            |
 | AI management system           | `/glossary/ai-management-system`           | 7            |
-| AI operating model             | `/glossary/ai-operating-model`             | 33           |
+| AI operating model             | `/glossary/ai-operating-model`             | 35           |
 | AI register                    | `/glossary/ai-register`                    | 55           |
 | Conformity assessment          | `/glossary/conformity-assessment`          | 5            |
 | Data classification            | `/glossary/data-classification`            | 22           |
