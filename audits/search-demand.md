@@ -1,6 +1,6 @@
 # Search demand: what Search Console measured
 
-Generated-from: 7693af50
+Generated-from: 4273b06d
 
 Measured: 2026-12-04 (window 2026-09-03 to 2026-12-02)
 
