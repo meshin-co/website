@@ -1,0 +1,14 @@
+[
+  {
+    "target": "src/data/post/how-to-collect-and-act-on-employee-feedback-about-ai-tools.md",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/12/how-to-collect-and-act-on-employee-feedback-about-ai-tools.json on 2026-12-03. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/12/how-to-collect-and-act-on-employee-feedback-about-ai-tools.json.",
+    "digest": "192b2b62bf20"
+  },
+  {
+    "target": "/blog/how-to-collect-and-act-on-employee-feedback-about-ai-tools",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/12/how-to-collect-and-act-on-employee-feedback-about-ai-tools.json on 2026-12-03. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/12/how-to-collect-and-act-on-employee-feedback-about-ai-tools.json.",
+    "digest": "0f10fb21a263"
+  }
+]
