@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "slug": "how-to-arrange-after-hours-on-call-coverage-for-ai-systems",
+  "title": "How to arrange after-hours on-call coverage for AI systems",
+  "format": "article",
+  "query": "how to arrange after-hours on-call coverage for ai systems",
+  "demand": {
+    "impressions": 0,
+    "position": null
+  },
+  "origin": "category",
+  "category": "operating-model",
+  "catchUp": {
+    "slot": "06:00",
+    "lateMinutes": 834
+  },
+  "runId": "47412842281-1",
+  "status": "claimed",
+  "claimedAt": "2026-12-04T19:54:51.469Z",
+  "expiresAt": "2026-12-18T19:54:51.469Z"
+}
