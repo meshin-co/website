@@ -259,5 +259,14 @@
       "against": "/blog/how-should-boards-divide-ai-oversight-among-committees",
       "detail": "the topic \"How should boards review AI insurance coverage?\" repeats /blog/how-should-boards-divide-ai-oversight-among-committees (\"How should boards divide AI oversight among committees?\"): its subject shares ai, board, should, 3 of the 6 stems of the smaller one, a containment of 0.50 against the threshold of 0.5"
     }
+  ],
+  "remeasures": [
+    {
+      "at": "2026-12-05T20:55:18.901Z",
+      "gate": "gate:orphans",
+      "measuredMain": "94e6dbd58fb0fad0495d790b3394c460f31bb100",
+      "mainSha": "064b294bec0dea0b8b83dc739baa73631502eeb4",
+      "result": "requested"
+    }
   ]
 }
