@@ -75,7 +75,7 @@ title `{spec name} specification {version} — meshin.co` · meta: what the vers
 | `/spec/evals-baseline`     | evals-baseline specification     | evals-baseline specification — meshin.co     | Every published version of the evals-baseline specification, and the address to cite for each.                                                         | evals-baseline specification     | 23    | ✓       |
 | `/spec/evals-baseline/1.0` | evals-baseline specification 1.0 | evals-baseline specification 1.0 — meshin.co | The evals-baseline specification 1.0 says what a regression in an agent evaluation is, and defines the baseline file, the findings and the exit codes. | evals-baseline specification 1.0 | 26    | ✓       |
 
-### article (51)
+### article (52)
 
 title `{short answer sentence} — meshin.co` · meta: the shortAnswer sentence, uncut · body intent: problem → mechanism → fix → takeaways
 
@@ -103,6 +103,7 @@ title `{short answer sentence} — meshin.co` · meta: the shortAnswer sentence,
 | `/blog/how-to-create-an-ai-training-plan-by-employee-role`         | how to create an ai training plan by employee role         | How to create an AI training plan by employee role — meshin.co         | Learn how to create an AI training plan by employee role, with exercises, checks, and clear ownership.                                                | How to create an AI training plan by employee role         | 35    | ✓       |
 | `/blog/how-to-decide-which-employee-data-can-be-used-in-ai-tools`  | how to decide which employee data can be used in ai tools  | How to decide which employee data can be used in AI tools — meshin.co  | How to decide which employee data can be used in AI tools depends on the task, the fields, vendor terms and approval controls.                        | How to decide which employee data can be used in AI tools  | 32    | ✓       |
 | `/blog/how-to-deploy-ai-agent-updates-with-canary-releases`        | how to deploy ai agent updates with canary releases        | How to deploy AI agent updates with canary releases — meshin.co        | Learn how to deploy AI agent updates with canary releases, including cohort selection, live checks and rollback.                                      | How to deploy AI agent updates with canary releases        | 31    | ✓       |
+| `/blog/how-to-handle-exceptions-to-your-ai-usage-policy`           | how to handle exceptions to your ai usage policy           | How to handle exceptions to your AI usage policy — meshin.co           | Learn how to handle exceptions to your AI usage policy, from the initial request through approval, monitoring and closure.                            | How to handle exceptions to your AI usage policy           | 31    | ✓       |
 | `/blog/how-to-let-customers-appeal-ai-assisted-decisions`          | how to let customers appeal ai-assisted decisions          | How to let customers appeal AI-assisted decisions — meshin.co          | How to let customers appeal AI-assisted decisions with clear notices, fair review and effective corrections.                                          | How to let customers appeal AI-assisted decisions          | 31    | ✓       |
 | `/blog/how-to-load-test-an-ai-agent-before-launch`                 | how to load test an ai agent before launch                 | How to load test an AI agent before launch — meshin.co                 | Load test an AI agent with realistic tasks, controlled demand, safe tool calls, and clear launch limits.                                              | How to load test an AI agent before launch                 | 32    | ✓       |
 | `/blog/how-to-negotiate-ai-vendor-data-use-terms`                  | how to negotiate ai vendor data-use terms                  | How to negotiate AI vendor data-use terms — meshin.co                  | Learn how to negotiate AI vendor data-use terms with clear limits on training, retention, supplier access, and deletion.                              | How to negotiate AI vendor data-use terms                  | 32    | ✓       |
@@ -471,11 +472,11 @@ One owning route per entity. The mention count is inbound references from other 
 | Entity                         | Owned by                                   | Mentioned by |
 | ------------------------------ | ------------------------------------------ | ------------ |
 | Agentic workflow               | `/glossary/agentic-workflow`               | 15           |
-| AI governance                  | `/glossary/ai-governance`                  | 72           |
+| AI governance                  | `/glossary/ai-governance`                  | 73           |
 | AI impact assessment           | `/glossary/ai-impact-assessment`           | 3            |
 | AI management system           | `/glossary/ai-management-system`           | 7            |
 | AI operating model             | `/glossary/ai-operating-model`             | 33           |
-| AI register                    | `/glossary/ai-register`                    | 55           |
+| AI register                    | `/glossary/ai-register`                    | 56           |
 | Conformity assessment          | `/glossary/conformity-assessment`          | 5            |
 | Data classification            | `/glossary/data-classification`            | 22           |
 | DPIA                           | `/glossary/dpia`                           | 6            |
