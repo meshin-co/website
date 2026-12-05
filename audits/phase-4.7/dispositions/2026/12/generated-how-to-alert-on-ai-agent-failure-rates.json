@@ -1,0 +1,14 @@
+[
+  {
+    "target": "src/data/post/how-to-alert-on-ai-agent-failure-rates.md",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/12/how-to-alert-on-ai-agent-failure-rates.json on 2026-12-05. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/12/how-to-alert-on-ai-agent-failure-rates.json.",
+    "digest": "60354f240185"
+  },
+  {
+    "target": "/blog/how-to-alert-on-ai-agent-failure-rates",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/12/how-to-alert-on-ai-agent-failure-rates.json on 2026-12-05. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/12/how-to-alert-on-ai-agent-failure-rates.json.",
+    "digest": "016e758eb161"
+  }
+]
