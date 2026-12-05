@@ -12,9 +12,9 @@
     "costUsd": 0.069632
   },
   "verdict": {
-    "state": "open",
+    "state": "merged",
     "reason": null,
-    "decidedAt": null
+    "decidedAt": "2026-12-05T20:54:55.039Z"
   },
   "escalations": [],
   "generation": {
@@ -235,5 +235,11 @@
       "against": "/blog/which-ai-decisions-need-board-approval",
       "detail": "the topic \"How should boards document dissent on AI decisions?\" repeats /blog/which-ai-decisions-need-board-approval (\"Which AI decisions need board approval?\"): its subject shares ai, board, decision, 3 of the 5 stems of the smaller one, a containment of 0.60 against the threshold of 0.5"
     }
-  ]
+  ],
+  "measurementDebt": {
+    "mergedCommit": "e9ce47a54e3834a9d2b9d52c5533d13ef141063b",
+    "fingerprint": "5d062bc751b61e5e996d2b18603e86f940c8f6df254a81df1e373e322de4abf6",
+    "recordedAt": "2026-12-05T20:54:55.039Z",
+    "clear": "cd site && GATE_PHASE=<bucket> npm run gate:lh && GATE_PHASE=<bucket> npm run lh:record"
+  }
 }
