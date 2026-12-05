@@ -6,23 +6,47 @@
   "attempts": [],
   "spend": {
     "tokens": {
-      "input": 12282,
-      "output": 880
+      "input": 37337,
+      "output": 7188
     },
-    "costUsd": 0.016682
+    "costUsd": 0.073277
   },
   "verdict": {
-    "state": "open",
-    "reason": null,
-    "decidedAt": null
+    "state": "escalated",
+    "reason": "Autowriter pull request #236: the gate's findings cannot be repaired by rewriting the entry, or the rewrite could not be made to pass the repair's own checks",
+    "decidedAt": "2026-12-04T20:17:36.733Z"
   },
-  "escalations": [],
+  "escalations": [
+    {
+      "id": "esc-1",
+      "kind": "unrepairable",
+      "title": "Autowriter pull request #236: the gate's findings cannot be repaired by rewriting the entry, or the rewrite could not be made to pass the repair's own checks",
+      "detail": "The repair of pull request #236 ended as unrepairable: the gate's findings cannot be repaired by rewriting the entry, or the rewrite could not be made to pass the repair's own checks.\nStop: refused at gate:orphans (chrome-only on /blog/ai-readiness-assessment-template-for-smb)\nRepair run: https://github.com/meshin-co/website/actions/runs/47416215438\nPull request: https://github.com/meshin-co/website/pull/236",
+      "stop": "refused",
+      "gate": "gate:orphans",
+      "rule": "chrome-only",
+      "subject": "/blog/ai-readiness-assessment-template-for-smb",
+      "ciRun": 47414476812,
+      "measuredMain": "50651121e6d5f0516d411ddcb9f6e24209065829",
+      "raisedAt": "2026-12-04T20:17:35.918Z",
+      "receipts": [
+        {
+          "channel": "issue",
+          "attemptedAt": "2026-12-04T20:17:35.918Z",
+          "delivered": true,
+          "status": 201,
+          "issue": 237,
+          "error": null
+        }
+      ]
+    }
+  ],
   "generation": {
     "tokens": {
-      "input": 12282,
-      "output": 880
+      "input": 37337,
+      "output": 7188
     },
-    "costUsd": 0.016682
+    "costUsd": 0.073277
   },
   "refusals": [
     {
@@ -234,6 +258,15 @@
       "reason": "same-subject",
       "against": "/blog/how-to-set-a-per-task-spending-limit-for-an-ai-agent",
       "detail": "the topic \"How to restrict an AI agent's tool permissions by task\" repeats /blog/how-to-set-a-per-task-spending-limit-for-an-ai-agent (\"How to set a per-task spending limit for an AI agent\"): its subject shares agent, ai, task, 3 of the 6 stems of the smaller one, a containment of 0.50 against the threshold of 0.5"
+    }
+  ],
+  "remeasures": [
+    {
+      "at": "2026-12-05T08:23:53.292Z",
+      "gate": "gate:orphans",
+      "measuredMain": "50651121e6d5f0516d411ddcb9f6e24209065829",
+      "mainSha": "66061f40a9145e402264fab2179b2c365b8803c3",
+      "result": "requested"
     }
   ]
 }

@@ -1,0 +1,370 @@
+{
+  "schema": 1,
+  "slug": "how-to-arrange-after-hours-on-call-coverage-for-ai-systems",
+  "runId": "47412842281-1",
+  "generatedAt": "2026-12-04T20:02:21.681Z",
+  "claim": {
+    "title": "How to arrange after-hours on-call coverage for AI systems",
+    "query": "how to arrange after-hours on-call coverage for ai systems",
+    "origin": "category",
+    "category": "operating-model",
+    "catchUp": {
+      "slot": "06:00",
+      "lateMinutes": 834
+    }
+  },
+  "demand": {
+    "impressions": 0,
+    "position": null,
+    "report": {
+      "path": "audits/search-demand.md",
+      "measured": "2026-12-04",
+      "windowStart": "2026-09-03",
+      "windowEnd": "2026-12-02",
+      "table": null
+    },
+    "row": null
+  },
+  "entry": {
+    "format": "article",
+    "route": "/blog/how-to-arrange-after-hours-on-call-coverage-for-ai-systems",
+    "path": "site/src/data/post/how-to-arrange-after-hours-on-call-coverage-for-ai-systems.md"
+  },
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_03f27880e2b72b44016b131b01ce0087d298a96f1404027239",
+  "published": {
+    "callIndex": 8
+  },
+  "calls": [
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0fe512415a949de2016b131a8d86c487d2a2c9a76b9571777b",
+      "requestDigest": "153f6b7457b98047823cbe3a6a678707e88502a88e04bfcf4e2dcd1b63410296",
+      "tokens": {
+        "input": 1722,
+        "output": 93
+      },
+      "costUsd": 0.002187,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_003a3413ca19330f016b131a90a14887d29dec150b710f3105",
+      "requestDigest": "331fd9a0d617aa20e6a68c1685b2ab4b36a17bc81f7ec2a5ad5406f098f437c6",
+      "tokens": {
+        "input": 1782,
+        "output": 94
+      },
+      "costUsd": 0.002252,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_082966ec312d25e3016b131a940f7c87d2b4cdab2affda925e",
+      "requestDigest": "c48a166bd3a5de4ed881cd0c20646bdc9bcde4ba87d2325149dc306c865e9d2e",
+      "tokens": {
+        "input": 1718,
+        "output": 198
+      },
+      "costUsd": 0.002708,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_040e1cb71439b81f016b131a9996c087d2ab72c938b94e2d1b",
+      "requestDigest": "4e693e9c13233928f09bd9fbde93ed67d0de9ef48b7a71e52b1cfd7eec082356",
+      "tokens": {
+        "input": 1786,
+        "output": 190
+      },
+      "costUsd": 0.002736,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_05b6aa9a6fb38359016b131a9faac087d2aded6e9be8d3f1d1",
+      "requestDigest": "aa5874f319c4671738468829f795dd8bc9cbf95e60c7023c4f8892d8efbbbe94",
+      "tokens": {
+        "input": 1719,
+        "output": 72
+      },
+      "costUsd": 0.002079,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_029e5f90dddf0d12016b131aa28e4887d29bbaf86b556372ac",
+      "requestDigest": "784963dfc06e6d0c572e41bebe7e602e79f095bbb27415c74da4e19a4f6f5efb",
+      "tokens": {
+        "input": 1829,
+        "output": 137
+      },
+      "costUsd": 0.002514,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_078a2b3315c02261016b131aa67f6887d28388fc5cf5c63030",
+      "requestDigest": "b9bab29804bc245cf99834bae52dca4cdb7dec363748e7be8d516614ed4d5817",
+      "tokens": {
+        "input": 1726,
+        "output": 96
+      },
+      "costUsd": 0.002206,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "draft",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0214dc1df1ee4a94016b131aad355887d2ac91781085e9b5ac",
+      "requestDigest": "6101c77d9fd015aa7b083a499d4e7b21af2aa04ff6a0900cf2d4ab9c4cea11fe",
+      "tokens": {
+        "input": 11076,
+        "output": 3319
+      },
+      "costUsd": 0.027671,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "correction",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_03f27880e2b72b44016b131b01ce0087d298a96f1404027239",
+      "requestDigest": "58a5eb4c5ff68576b75db07a233ab39e9d13c3e7d7d8bf7f554cdfb0886d91d4",
+      "tokens": {
+        "input": 13979,
+        "output": 2989
+      },
+      "costUsd": 0.028924,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    }
+  ],
+  "totals": {
+    "tokens": {
+      "input": 37337,
+      "output": 7188
+    },
+    "costUsd": 0.073277
+  },
+  "ledger": "audits/autowriter/2026/12/how-to-arrange-after-hours-on-call-coverage-for-ai-systems.json",
+  "modelChecks": [
+    {
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "model": "gpt-6.1-terra",
+      "shutdownDate": null,
+      "note": null
+    }
+  ],
+  "prompt": {
+    "digest": "fa2fcd45c3b14a378cb6a2671776755043d0b575d8171cc534f0244a9545d1f4",
+    "schemaDigest": "31c64a5409d38870844e23d70c1bb720deab7b0640d7e9e9f87ad50c402c2856",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "7983e72318b2701ef667d48ce7fff71de6bc58227340fa77be86897b066bb2f5"
+      },
+      {
+        "path": "site/.agents/skills/write-copy.md",
+        "sha256": "5ee2bdcc9ac92bc807008346f0df968492d19d486fc353d600641e46cc768ed3"
+      },
+      {
+        "path": "site/.agents/skills/write-for-humans.md",
+        "sha256": "ade73f7620f39a2c4cfa0a8580fe19b813489f6838baad5d82f84c187dbe0e28"
+      },
+      {
+        "path": "site/.agents/skills/place-a-new-text.md",
+        "sha256": "58fa70499845183ae128d2ee14aec8732de857f4b4582ae08ef02ce56996a0f1"
+      },
+      {
+        "path": "site/.agents/skills/add-collection-entry.md",
+        "sha256": "1e291e4336807e99144f2a63cfd94220707c1c99d9084f960e26799cbf12fde8"
+      },
+      {
+        "path": "site/src/content.config.ts",
+        "sha256": "bfb02303381d779e9551eb07526273d9ebecba36e6d2abda5692ac878241e479"
+      },
+      {
+        "path": "docs/CONTENT-GATE.md",
+        "sha256": "64bfe780e4efa67970d3d0ba3f5611f18b39e9d17180bb877919feb6fde68e11"
+      },
+      {
+        "path": "docs/SEMANTIC-CORE.md",
+        "sha256": "cda4ed0ea7f1ba71e1e5b8d57a1cb61d5028c0e9b92a7b28ef5bc4d149ea482a"
+      },
+      {
+        "path": "site/banned-phrases.json",
+        "sha256": "7edefc6e7dfa3c7a1601691322d542c68cb4524ecdcb9774af338c0a1ff774e0"
+      },
+      {
+        "path": "site/controlled-words.json",
+        "sha256": "b57e51a3dff47269f22540e158a551c1a3525a114ae889da95a8f7c243cfa1e6"
+      },
+      {
+        "path": "site/content-facts.json",
+        "sha256": "355ea0c69cc5f7cd421dd30ca304e71fbd30285a77615e7934659b19a4265b73"
+      },
+      {
+        "path": "audits/sentence-band.json",
+        "sha256": "41166c0fa3cf3e30edd38a1d34df8dfd080a148b9a11688922a84e4cd867d37d"
+      },
+      {
+        "path": "audits/entry-length.json",
+        "sha256": "335b319f574303048377660b1031639d0c0684e99ba8a07f86043b8c9347df1e"
+      },
+      {
+        "path": "audits/routes.json",
+        "sha256": "15b1d9334afe4ff1e1b1b4a5328059f629291863fa332e3d77f62c1bab5aee97"
+      },
+      {
+        "path": "site/src/data/tags.mjs",
+        "sha256": "f64e24db8dca1c487b003c3d3cac0b30d8f5290ec8ab26b658c8b3abf574a4cc"
+      }
+    ]
+  },
+  "tree": {
+    "parent": "50651121e6d5f0516d411ddcb9f6e24209065829",
+    "fingerprint": "a781c85357dbd716c601e0a9ba661ffe1101ab8684dda67076e90e8d1b832a5b"
+  },
+  "claimTable": [],
+  "band": {
+    "measuredOn": "2026-11-10",
+    "limits": {
+      "format": "article",
+      "threshold": 12,
+      "justBelowFrom": 8,
+      "minimumSentences": 8,
+      "medianFloor": 10,
+      "medianCeiling": 15,
+      "belowThresholdCap": 0.5779,
+      "justBelowCap": 0.2907
+    },
+    "measured": {
+      "format": "article",
+      "sentences": 122,
+      "median": 15,
+      "shareBelowThreshold": 0.205,
+      "shareJustBelow": 0.1804,
+      "threshold": 12
+    }
+  },
+  "files": [
+    "audits/autowriter/2026/12/how-to-arrange-after-hours-on-call-coverage-for-ai-systems.json",
+    "audits/autowriter/claims/2026/12/how-to-arrange-after-hours-on-call-coverage-for-ai-systems.json",
+    "audits/autowriter/generations/2026/12/how-to-arrange-after-hours-on-call-coverage-for-ai-systems.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-ai-readiness-assessment-template-for-smb.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-allocate-shared-ai-tool-costs-across-departments.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-assign-roles-and-escalation-paths-for-ai-incidents.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-create-an-ai-training-plan-by-employee-role.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-prioritize-competing-ai-project-requests.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-retire-an-ai-tool-when-its-vendor-contract-ends.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-review-ai-generated-customer-support-replies.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-review-ai-vendor-model-updates-after-deployment.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-set-up-an-ai-steering-committee.json",
+    "audits/phase-4.7/dispositions/2026/12/generated-how-to-arrange-after-hours-on-call-coverage-for-ai-systems.json",
+    "audits/phase-4.7/dispositions/ai-operating-model-mcp-resources.json",
+    "audits/phase-4.7/dispositions/articles-telemetry.json",
+    "audits/phase-4.7/dispositions/routes.json",
+    "audits/routes.json",
+    "audits/spend-report.md",
+    "docs/SEMANTIC-CORE.md",
+    "site/content-facts.json",
+    "site/src/data/post/how-to-arrange-after-hours-on-call-coverage-for-ai-systems.md"
+  ],
+  "gates": [
+    {
+      "name": "semantic-core",
+      "exit": 0
+    },
+    {
+      "name": "gate:registers",
+      "exit": 0
+    },
+    {
+      "name": "gate:editorial",
+      "exit": 0
+    },
+    {
+      "name": "gate:content",
+      "exit": 0
+    },
+    {
+      "name": "gate:human",
+      "exit": 0
+    },
+    {
+      "name": "gate:machine",
+      "exit": 0
+    }
+  ]
+}
