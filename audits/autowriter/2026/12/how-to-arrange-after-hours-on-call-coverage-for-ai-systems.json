@@ -259,5 +259,14 @@
       "against": "/blog/how-to-set-a-per-task-spending-limit-for-an-ai-agent",
       "detail": "the topic \"How to restrict an AI agent's tool permissions by task\" repeats /blog/how-to-set-a-per-task-spending-limit-for-an-ai-agent (\"How to set a per-task spending limit for an AI agent\"): its subject shares agent, ai, task, 3 of the 6 stems of the smaller one, a containment of 0.50 against the threshold of 0.5"
     }
+  ],
+  "remeasures": [
+    {
+      "at": "2026-12-05T08:23:53.292Z",
+      "gate": "gate:orphans",
+      "measuredMain": "50651121e6d5f0516d411ddcb9f6e24209065829",
+      "mainSha": "66061f40a9145e402264fab2179b2c365b8803c3",
+      "result": "requested"
+    }
   ]
 }
