@@ -266,7 +266,7 @@
       "gate": "gate:orphans",
       "measuredMain": "50651121e6d5f0516d411ddcb9f6e24209065829",
       "mainSha": "66061f40a9145e402264fab2179b2c365b8803c3",
-      "result": "requested"
+      "result": "reproduced"
     }
   ]
 }
