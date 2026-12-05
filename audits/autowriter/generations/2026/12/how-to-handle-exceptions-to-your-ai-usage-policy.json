@@ -1,0 +1,314 @@
+{
+  "schema": 1,
+  "slug": "how-to-handle-exceptions-to-your-ai-usage-policy",
+  "runId": "47498754839-1",
+  "generatedAt": "2026-12-05T08:30:59.832Z",
+  "claim": {
+    "title": "How to handle exceptions to your AI usage policy",
+    "query": "how to handle exceptions to your ai usage policy",
+    "origin": "category",
+    "category": "governance",
+    "catchUp": {
+      "slot": "06:00",
+      "lateMinutes": 144
+    }
+  },
+  "demand": {
+    "impressions": 0,
+    "position": null,
+    "report": {
+      "path": "audits/search-demand.md",
+      "measured": "2026-12-05",
+      "windowStart": "2026-09-04",
+      "windowEnd": "2026-12-03",
+      "table": null
+    },
+    "row": null
+  },
+  "entry": {
+    "format": "article",
+    "route": "/blog/how-to-handle-exceptions-to-your-ai-usage-policy",
+    "path": "site/src/data/post/how-to-handle-exceptions-to-your-ai-usage-policy.md"
+  },
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_010feb326a895712016b13ca88eacc87d2839080a07200b766",
+  "published": {
+    "callIndex": 5
+  },
+  "calls": [
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0315f85d6cdbef55016b13ca3b494087d0be1d8cfe84dc2530",
+      "requestDigest": "5ec35eaf7060753314a32b7ce8b8a544dd380b7ec1b5b2153682a1bc8668f910",
+      "tokens": {
+        "input": 1735,
+        "output": 98
+      },
+      "costUsd": 0.002225,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_05e30597ef74fe12016b13ca3ef01c87d0b7f4cc0460192b62",
+      "requestDigest": "c6c392d1afa25896dbb03f309079bdeb5bba9b67777450b431c63ba4aa265d86",
+      "tokens": {
+        "input": 1795,
+        "output": 126
+      },
+      "costUsd": 0.002425,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_040ee6ffcfedd40b016b13ca41e9fc87d0908605988ea45c35",
+      "requestDigest": "9b219ed5aa3868289c8e8a0e3f3e9ad3a1d7797d6b6f8154cf0178f402ac0a89",
+      "tokens": {
+        "input": 1731,
+        "output": 171
+      },
+      "costUsd": 0.002586,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_070666000ec52244016b13ca46e2e087d2abd1cbba49b505ed",
+      "requestDigest": "e25b2700ab3b1a32213af08ee5654ee260a88040de5f6937a261840fe968a0d4",
+      "tokens": {
+        "input": 1789,
+        "output": 191
+      },
+      "costUsd": 0.002744,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "draft",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0dd79173bb66bdd0016b13ca4f879c87d0990bca35c848ff3b",
+      "requestDigest": "7f7bbcd5f3120c3feb15987e9dcb5c9a9daff4f12d0443fa414509e9fb19d0ad",
+      "tokens": {
+        "input": 11059,
+        "output": 3808
+      },
+      "costUsd": 0.030099,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "correction",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_010feb326a895712016b13ca88eacc87d2839080a07200b766",
+      "requestDigest": "6d397bb49013ad6d5e347fe8f279f9467dd28d2748c80b7c97a9448097d8bea0",
+      "tokens": {
+        "input": 13993,
+        "output": 3112
+      },
+      "costUsd": 0.029553,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    }
+  ],
+  "totals": {
+    "tokens": {
+      "input": 32102,
+      "output": 7506
+    },
+    "costUsd": 0.069632
+  },
+  "ledger": "audits/autowriter/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json",
+  "modelChecks": [
+    {
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "model": "gpt-6.1-terra",
+      "shutdownDate": null,
+      "note": null
+    }
+  ],
+  "prompt": {
+    "digest": "224d783390b5f6e34fb5b96f818a8ec3e4d42118641982d842db2ff4f5796bfe",
+    "schemaDigest": "31c64a5409d38870844e23d70c1bb720deab7b0640d7e9e9f87ad50c402c2856",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "7983e72318b2701ef667d48ce7fff71de6bc58227340fa77be86897b066bb2f5"
+      },
+      {
+        "path": "site/.agents/skills/write-copy.md",
+        "sha256": "5ee2bdcc9ac92bc807008346f0df968492d19d486fc353d600641e46cc768ed3"
+      },
+      {
+        "path": "site/.agents/skills/write-for-humans.md",
+        "sha256": "ade73f7620f39a2c4cfa0a8580fe19b813489f6838baad5d82f84c187dbe0e28"
+      },
+      {
+        "path": "site/.agents/skills/place-a-new-text.md",
+        "sha256": "58fa70499845183ae128d2ee14aec8732de857f4b4582ae08ef02ce56996a0f1"
+      },
+      {
+        "path": "site/.agents/skills/add-collection-entry.md",
+        "sha256": "1e291e4336807e99144f2a63cfd94220707c1c99d9084f960e26799cbf12fde8"
+      },
+      {
+        "path": "site/src/content.config.ts",
+        "sha256": "bfb02303381d779e9551eb07526273d9ebecba36e6d2abda5692ac878241e479"
+      },
+      {
+        "path": "docs/CONTENT-GATE.md",
+        "sha256": "64bfe780e4efa67970d3d0ba3f5611f18b39e9d17180bb877919feb6fde68e11"
+      },
+      {
+        "path": "docs/SEMANTIC-CORE.md",
+        "sha256": "cda4ed0ea7f1ba71e1e5b8d57a1cb61d5028c0e9b92a7b28ef5bc4d149ea482a"
+      },
+      {
+        "path": "site/banned-phrases.json",
+        "sha256": "7edefc6e7dfa3c7a1601691322d542c68cb4524ecdcb9774af338c0a1ff774e0"
+      },
+      {
+        "path": "site/controlled-words.json",
+        "sha256": "b57e51a3dff47269f22540e158a551c1a3525a114ae889da95a8f7c243cfa1e6"
+      },
+      {
+        "path": "site/content-facts.json",
+        "sha256": "355ea0c69cc5f7cd421dd30ca304e71fbd30285a77615e7934659b19a4265b73"
+      },
+      {
+        "path": "audits/sentence-band.json",
+        "sha256": "41166c0fa3cf3e30edd38a1d34df8dfd080a148b9a11688922a84e4cd867d37d"
+      },
+      {
+        "path": "audits/entry-length.json",
+        "sha256": "335b319f574303048377660b1031639d0c0684e99ba8a07f86043b8c9347df1e"
+      },
+      {
+        "path": "audits/routes.json",
+        "sha256": "15b1d9334afe4ff1e1b1b4a5328059f629291863fa332e3d77f62c1bab5aee97"
+      },
+      {
+        "path": "site/src/data/tags.mjs",
+        "sha256": "f64e24db8dca1c487b003c3d3cac0b30d8f5290ec8ab26b658c8b3abf574a4cc"
+      }
+    ]
+  },
+  "tree": {
+    "parent": "ad7984f169870c0d66e667f5b2be2e5f6a294d69",
+    "fingerprint": "a781c85357dbd716c601e0a9ba661ffe1101ab8684dda67076e90e8d1b832a5b"
+  },
+  "claimTable": [],
+  "band": {
+    "measuredOn": "2026-11-10",
+    "limits": {
+      "format": "article",
+      "threshold": 12,
+      "justBelowFrom": 8,
+      "minimumSentences": 8,
+      "medianFloor": 10,
+      "medianCeiling": 15,
+      "belowThresholdCap": 0.5779,
+      "justBelowCap": 0.2907
+    },
+    "measured": {
+      "format": "article",
+      "sentences": 132,
+      "median": 14,
+      "shareBelowThreshold": 0.2804,
+      "shareJustBelow": 0.2273,
+      "threshold": 12
+    }
+  },
+  "files": [
+    "audits/autowriter/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json",
+    "audits/autowriter/claims/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json",
+    "audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-ai-vendor-assessment-questionnaire-template.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-assign-an-owner-to-each-ai-tool.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-audit-employee-compliance-with-ai-usage-rules.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-decide-which-employee-data-can-be-used-in-ai-tools.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-let-customers-appeal-ai-assisted-decisions.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-negotiate-ai-vendor-data-use-terms.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-rank-ai-use-cases-by-risk.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-run-a-quarterly-ai-tool-access-review.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-set-ai-chat-retention-rules.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-test-an-ai-hiring-tool-for-bias.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-named-person-responsible-for-ai-risk-in-vendor-procurement.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-when-should-a-business-disclose-ai-use-to-customers.json",
+    "audits/phase-4.7/dispositions/2026/12/generated-how-to-handle-exceptions-to-your-ai-usage-policy.json",
+    "audits/phase-4.7/dispositions/routes.json",
+    "audits/routes.json",
+    "audits/spend-report.md",
+    "docs/SEMANTIC-CORE.md",
+    "site/content-facts.json",
+    "site/src/data/post/how-to-handle-exceptions-to-your-ai-usage-policy.md"
+  ],
+  "gates": [
+    {
+      "name": "semantic-core",
+      "exit": 0
+    },
+    {
+      "name": "gate:registers",
+      "exit": 0
+    },
+    {
+      "name": "gate:editorial",
+      "exit": 0
+    },
+    {
+      "name": "gate:content",
+      "exit": 0
+    },
+    {
+      "name": "gate:human",
+      "exit": 0
+    },
+    {
+      "name": "gate:machine",
+      "exit": 0
+    }
+  ]
+}

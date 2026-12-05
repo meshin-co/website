@@ -1,0 +1,14 @@
+[
+  {
+    "target": "src/data/post/how-to-handle-exceptions-to-your-ai-usage-policy.md",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json on 2026-12-05. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json.",
+    "digest": "1d6ffcd723d8"
+  },
+  {
+    "target": "/blog/how-to-handle-exceptions-to-your-ai-usage-policy",
+    "status": "rewritten",
+    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json on 2026-12-05. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json.",
+    "digest": "e77e0d112123"
+  }
+]
