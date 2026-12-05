@@ -33,21 +33,21 @@
     "target": "/blog",
     "location": "head.title",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/what-ai-controls-should-boards-ask-internal-audit-to-test (generation record audits/autowriter/generations/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "4f5d62703021"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-handle-exceptions-to-your-ai-usage-policy (generation record audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "ada276fc0748"
   },
   {
     "target": "/blog",
     "location": "body.p",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/what-ai-controls-should-boards-ask-internal-audit-to-test (generation record audits/autowriter/generations/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "4f5d62703021"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-handle-exceptions-to-your-ai-usage-policy (generation record audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "ada276fc0748"
   },
   {
     "target": "/blog/ai-acceptable-use-policy-for-a-50-person-company",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "40b667f5aab6"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-handle-exceptions-to-your-ai-usage-policy (generation record audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "faa6881029ef"
   },
   {
     "target": "/blog/category/agentic-architecture",
@@ -80,8 +80,8 @@
   {
     "target": "/blog/category/governance",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "b11f14f57e6f"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-handle-exceptions-to-your-ai-usage-policy (generation record audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "c4741ceaff47"
   },
   {
     "target": "/blog/category/operating-model",
@@ -114,14 +114,14 @@
   {
     "target": "/blog/how-to-build-an-ai-system-register-in-a-week",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-test-an-ai-hiring-tool-for-bias (generation record audits/autowriter/generations/2026/11/how-to-test-an-ai-hiring-tool-for-bias.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "80d60558a09b"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-handle-exceptions-to-your-ai-usage-policy (generation record audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "42886ae8ca77"
   },
   {
     "target": "/blog/tag/acceptable-use-policy",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-create-an-ai-training-plan-by-employee-role (generation record audits/autowriter/generations/2026/11/how-to-create-an-ai-training-plan-by-employee-role.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "df2269590a45"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-handle-exceptions-to-your-ai-usage-policy (generation record audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "c42535377947"
   },
   {
     "target": "/blog/tag/agentic-architecture",
@@ -148,22 +148,22 @@
     "target": "/blog/tag/ai-governance",
     "location": "head.title",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/what-ai-controls-should-boards-ask-internal-audit-to-test (generation record audits/autowriter/generations/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "d72acb0aac66"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-handle-exceptions-to-your-ai-usage-policy (generation record audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "91dbf5dab473"
   },
   {
     "target": "/blog/tag/ai-governance",
     "location": "body.h1",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/what-ai-controls-should-boards-ask-internal-audit-to-test (generation record audits/autowriter/generations/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "d72acb0aac66"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-handle-exceptions-to-your-ai-usage-policy (generation record audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "91dbf5dab473"
   },
   {
     "target": "/blog/tag/ai-governance",
     "location": "body.p",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/what-ai-controls-should-boards-ask-internal-audit-to-test (generation record audits/autowriter/generations/2026/11/what-ai-controls-should-boards-ask-internal-audit-to-test.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "d72acb0aac66"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-handle-exceptions-to-your-ai-usage-policy (generation record audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "91dbf5dab473"
   },
   {
     "target": "/blog/tag/ai-pilots",
@@ -258,8 +258,8 @@
   {
     "target": "/blog/tag/policy-enforcement",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-let-customers-appeal-ai-assisted-decisions (generation record audits/autowriter/generations/2026/11/how-to-let-customers-appeal-ai-assisted-decisions.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "7ec9483686e1"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-handle-exceptions-to-your-ai-usage-policy (generation record audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "6dc10528c638"
   },
   {
     "target": "/blog/tag/production-readiness",
