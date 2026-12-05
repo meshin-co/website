@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "slug": "how-to-handle-exceptions-to-your-ai-usage-policy",
+  "title": "How to handle exceptions to your AI usage policy",
+  "format": "article",
+  "query": "how to handle exceptions to your ai usage policy",
+  "demand": {
+    "impressions": 0,
+    "position": null
+  },
+  "origin": "category",
+  "category": "governance",
+  "catchUp": {
+    "slot": "06:00",
+    "lateMinutes": 144
+  },
+  "runId": "47498754839-1",
+  "status": "claimed",
+  "claimedAt": "2026-12-05T08:24:25.784Z",
+  "expiresAt": "2026-12-19T08:24:25.784Z"
+}
