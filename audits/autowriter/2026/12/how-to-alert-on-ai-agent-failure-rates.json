@@ -6,23 +6,47 @@
   "attempts": [],
   "spend": {
     "tokens": {
-      "input": 10574,
-      "output": 742
+      "input": 35666,
+      "output": 7323
     },
-    "costUsd": 0.014284
+    "costUsd": 0.072281
   },
   "verdict": {
-    "state": "open",
-    "reason": null,
-    "decidedAt": null
+    "state": "escalated",
+    "reason": "Autowriter pull request #239: the gate's findings cannot be repaired by rewriting the entry, or the rewrite could not be made to pass the repair's own checks",
+    "decidedAt": "2026-12-05T17:28:19.517Z"
   },
-  "escalations": [],
+  "escalations": [
+    {
+      "id": "esc-1",
+      "kind": "unrepairable",
+      "title": "Autowriter pull request #239: the gate's findings cannot be repaired by rewriting the entry, or the rewrite could not be made to pass the repair's own checks",
+      "detail": "The repair of pull request #239 ended as unrepairable: the gate's findings cannot be repaired by rewriting the entry, or the rewrite could not be made to pass the repair's own checks.\nStop: refused at gate:orphans (chrome-only on /blog/how-to-sandbox-ai-agent-code-execution)\nRepair run: https://github.com/meshin-co/website/actions/runs/47547533610\nPull request: https://github.com/meshin-co/website/pull/239",
+      "stop": "refused",
+      "gate": "gate:orphans",
+      "rule": "chrome-only",
+      "subject": "/blog/how-to-sandbox-ai-agent-code-execution",
+      "ciRun": 47546541896,
+      "measuredMain": "94e6dbd58fb0fad0495d790b3394c460f31bb100",
+      "raisedAt": "2026-12-05T17:28:18.929Z",
+      "receipts": [
+        {
+          "channel": "issue",
+          "attemptedAt": "2026-12-05T17:28:18.929Z",
+          "delivered": true,
+          "status": 201,
+          "issue": 240,
+          "error": null
+        }
+      ]
+    }
+  ],
   "generation": {
     "tokens": {
-      "input": 10574,
-      "output": 742
+      "input": 35666,
+      "output": 7323
     },
-    "costUsd": 0.014284
+    "costUsd": 0.072281
   },
   "refusals": [
     {
