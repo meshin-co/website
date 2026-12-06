@@ -8,7 +8,7 @@
   {
     "target": "/blog/how-to-handle-exceptions-to-your-ai-usage-policy",
     "status": "rewritten",
-    "reason": "Written by the unattended writer from the claim in audits/autowriter/claims/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json on 2026-12-05. No human has read this text. Every hard fact in it is bound to a source in audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json.",
-    "digest": "e77e0d112123"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-preserve-evidence-after-an-ai-incident (generation record audits/autowriter/generations/2026/12/how-to-preserve-evidence-after-an-ai-incident.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "d83607b1d918"
   }
 ]

@@ -8,7 +8,7 @@
   {
     "target": "/blog/named-person-responsible-for-ai-risk-in-vendor-procurement",
     "status": "rewritten",
-    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-handle-exceptions-to-your-ai-usage-policy (generation record audits/autowriter/generations/2026/12/how-to-handle-exceptions-to-your-ai-usage-policy.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
-    "digest": "e1b02703ecad"
+    "reason": "The text of this target changed in the run in which the unattended writer added /blog/how-to-preserve-evidence-after-an-ai-incident (generation record audits/autowriter/generations/2026/12/how-to-preserve-evidence-after-an-ai-incident.json). The text the writer added was written by a model, and no human has read it. Whatever review the previous reason of this entry recorded covers the text that was there before; that reason is in the git history of this file.",
+    "digest": "5f763541e980"
   }
 ]
