@@ -6,10 +6,10 @@
   "attempts": [],
   "spend": {
     "tokens": {
-      "input": 7122,
-      "output": 442
+      "input": 32526,
+      "output": 7653
     },
-    "costUsd": 0.009332
+    "costUsd": 0.070791
   },
   "verdict": {
     "state": "open",
@@ -19,10 +19,10 @@
   "escalations": [],
   "generation": {
     "tokens": {
-      "input": 7122,
-      "output": 442
+      "input": 32526,
+      "output": 7653
     },
-    "costUsd": 0.009332
+    "costUsd": 0.070791
   },
   "refusals": [
     {
