@@ -1,0 +1,334 @@
+{
+  "schema": 1,
+  "slug": "how-to-label-company-documents-for-safe-use-in-ai-tools",
+  "runId": "47626097233-1",
+  "generatedAt": "2026-12-06T08:13:37.380Z",
+  "claim": {
+    "title": "How to label company documents for safe use in AI tools",
+    "query": "how to label company documents for safe use in ai tools",
+    "origin": "category",
+    "category": "governance",
+    "catchUp": {
+      "slot": "06:00",
+      "lateMinutes": 127
+    }
+  },
+  "demand": {
+    "impressions": 0,
+    "position": null,
+    "report": {
+      "path": "audits/search-demand.md",
+      "measured": "2026-12-06",
+      "windowStart": "2026-09-05",
+      "windowEnd": "2026-12-04",
+      "table": null
+    },
+    "row": null
+  },
+  "entry": {
+    "format": "article",
+    "route": "/blog/how-to-label-company-documents-for-safe-use-in-ai-tools",
+    "path": "site/src/data/post/how-to-label-company-documents-for-safe-use-in-ai-tools.md"
+  },
+  "provider": "openai",
+  "model": "gpt-6.1-terra",
+  "responseId": "resp_08886e6e03f62ff6016b151816f07087d2b4cd71c6afd88077",
+  "published": {
+    "callIndex": 5
+  },
+  "calls": [
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_06db9fd15971e33e016b1517d0e8ac87d298465a0eb0436434",
+      "requestDigest": "9cad2866e9807a3789671f1c7377f9c9f22fb935fb1e23afdd29a9d5923a31fe",
+      "tokens": {
+        "input": 1767,
+        "output": 100
+      },
+      "costUsd": 0.002267,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0840056ff096a6d5016b1517d3118887d296c3f3ddc28fb5b0",
+      "requestDigest": "86ea6dbaf7eb406bd76d4d092df43ba200e305d0be6ea4822746d7a1a6ad7fd9",
+      "tokens": {
+        "input": 1829,
+        "output": 67
+      },
+      "costUsd": 0.002164,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0831675a4c3c21ab016b1517d5464c87d29a278a32b73de53d",
+      "requestDigest": "8f45b06b660b629127e5375a82c64aaef970832f1248081fba4f543a29b303f3",
+      "tokens": {
+        "input": 1763,
+        "output": 200
+      },
+      "costUsd": 0.002763,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "max_output_tokens"
+    },
+    {
+      "role": "topic",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_0f79a1eb3435103c016b1517d9a7cc87d298cd49f88bdaf766",
+      "requestDigest": "8f45b06b660b629127e5375a82c64aaef970832f1248081fba4f543a29b303f3",
+      "tokens": {
+        "input": 1763,
+        "output": 75
+      },
+      "costUsd": 0.002138,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "draft",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_014fb6dc12e4a673016b1517df26cc87d29ab45eec9ac76036",
+      "requestDigest": "5c9d43b2bac8b5b04d26c79bf67d14a16c662bfdd582ea8f2caf80dc92d33753",
+      "tokens": {
+        "input": 11085,
+        "output": 3833
+      },
+      "costUsd": 0.03025,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    },
+    {
+      "role": "correction",
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "configuredModel": "gpt-6.1-terra",
+      "resolvedModel": "gpt-6.1-terra",
+      "responseId": "resp_08886e6e03f62ff6016b151816f07087d2b4cd71c6afd88077",
+      "requestDigest": "6f4154b5a5edcc897f60cfce616c96117d2243c50cf1b931ada17149d665674a",
+      "tokens": {
+        "input": 14319,
+        "output": 3378
+      },
+      "costUsd": 0.031209,
+      "price": {
+        "inputPerMillion": 1,
+        "outputPerMillion": 5
+      },
+      "stopReason": "completed"
+    }
+  ],
+  "totals": {
+    "tokens": {
+      "input": 32526,
+      "output": 7653
+    },
+    "costUsd": 0.070791
+  },
+  "ledger": "audits/autowriter/2026/12/how-to-label-company-documents-for-safe-use-in-ai-tools.json",
+  "modelChecks": [
+    {
+      "vendor": "openai",
+      "modelVariable": "OPENAI_WRITING_MODEL",
+      "model": "gpt-6.1-terra",
+      "shutdownDate": null,
+      "note": null
+    }
+  ],
+  "prompt": {
+    "digest": "ddb30a290b426f4f825525677b12b093b8f9f1bf56d22987bb20aa19da7ab7aa",
+    "schemaDigest": "31c64a5409d38870844e23d70c1bb720deab7b0640d7e9e9f87ad50c402c2856",
+    "files": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "7983e72318b2701ef667d48ce7fff71de6bc58227340fa77be86897b066bb2f5"
+      },
+      {
+        "path": "site/.agents/skills/write-copy.md",
+        "sha256": "5ee2bdcc9ac92bc807008346f0df968492d19d486fc353d600641e46cc768ed3"
+      },
+      {
+        "path": "site/.agents/skills/write-for-humans.md",
+        "sha256": "ade73f7620f39a2c4cfa0a8580fe19b813489f6838baad5d82f84c187dbe0e28"
+      },
+      {
+        "path": "site/.agents/skills/place-a-new-text.md",
+        "sha256": "58fa70499845183ae128d2ee14aec8732de857f4b4582ae08ef02ce56996a0f1"
+      },
+      {
+        "path": "site/.agents/skills/add-collection-entry.md",
+        "sha256": "1e291e4336807e99144f2a63cfd94220707c1c99d9084f960e26799cbf12fde8"
+      },
+      {
+        "path": "site/src/content.config.ts",
+        "sha256": "bfb02303381d779e9551eb07526273d9ebecba36e6d2abda5692ac878241e479"
+      },
+      {
+        "path": "docs/CONTENT-GATE.md",
+        "sha256": "64bfe780e4efa67970d3d0ba3f5611f18b39e9d17180bb877919feb6fde68e11"
+      },
+      {
+        "path": "docs/SEMANTIC-CORE.md",
+        "sha256": "3fbed11d89a28fe327ca8ab9000f808380a43d696ea50105d2530aaf1d8aaa94"
+      },
+      {
+        "path": "site/banned-phrases.json",
+        "sha256": "7edefc6e7dfa3c7a1601691322d542c68cb4524ecdcb9774af338c0a1ff774e0"
+      },
+      {
+        "path": "site/controlled-words.json",
+        "sha256": "b57e51a3dff47269f22540e158a551c1a3525a114ae889da95a8f7c243cfa1e6"
+      },
+      {
+        "path": "site/content-facts.json",
+        "sha256": "c0152b7d6b7c5d57f43381b026d6c5e7373cb3ed3c7c6ca86f04ee5e34f7ff2c"
+      },
+      {
+        "path": "audits/sentence-band.json",
+        "sha256": "41166c0fa3cf3e30edd38a1d34df8dfd080a148b9a11688922a84e4cd867d37d"
+      },
+      {
+        "path": "audits/entry-length.json",
+        "sha256": "335b319f574303048377660b1031639d0c0684e99ba8a07f86043b8c9347df1e"
+      },
+      {
+        "path": "audits/routes.json",
+        "sha256": "d4d9a599777641b95c138d35dff47086420c384b044dc8e3c27c179b2563310a"
+      },
+      {
+        "path": "site/src/data/tags.mjs",
+        "sha256": "f64e24db8dca1c487b003c3d3cac0b30d8f5290ec8ab26b658c8b3abf574a4cc"
+      }
+    ]
+  },
+  "tree": {
+    "parent": "c0aa1ddff2153aa423d67bdfef82c2c75b7433e4",
+    "fingerprint": "5d062bc751b61e5e996d2b18603e86f940c8f6df254a81df1e373e322de4abf6"
+  },
+  "claimTable": [
+    {
+      "sentence": "A label alone does not prevent disclosure.",
+      "marker": "own-reading",
+      "source": null,
+      "span": null
+    },
+    {
+      "sentence": "Apply the strictest relevant label when a file combines material from different classes.",
+      "marker": "own-reading",
+      "source": null,
+      "span": null
+    },
+    {
+      "sentence": "Treat a generated draft as derived material and start with the strictest relevant label on its inputs.",
+      "marker": "own-reading",
+      "source": null,
+      "span": null
+    }
+  ],
+  "band": {
+    "measuredOn": "2026-11-10",
+    "limits": {
+      "format": "article",
+      "threshold": 12,
+      "justBelowFrom": 8,
+      "minimumSentences": 8,
+      "medianFloor": 10,
+      "medianCeiling": 15,
+      "belowThresholdCap": 0.5779,
+      "justBelowCap": 0.2907
+    },
+    "measured": {
+      "format": "article",
+      "sentences": 132,
+      "median": 15,
+      "shareBelowThreshold": 0.197,
+      "shareJustBelow": 0.1667,
+      "threshold": 12
+    }
+  },
+  "files": [
+    "audits/autowriter/2026/12/how-to-label-company-documents-for-safe-use-in-ai-tools.json",
+    "audits/autowriter/claims/2026/12/how-to-label-company-documents-for-safe-use-in-ai-tools.json",
+    "audits/autowriter/generations/2026/12/how-to-label-company-documents-for-safe-use-in-ai-tools.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-ai-vendor-assessment-questionnaire-template.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-assign-an-owner-to-each-ai-tool.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-audit-employee-compliance-with-ai-usage-rules.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-decide-which-employee-data-can-be-used-in-ai-tools.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-let-customers-appeal-ai-assisted-decisions.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-negotiate-ai-vendor-data-use-terms.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-rank-ai-use-cases-by-risk.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-run-a-quarterly-ai-tool-access-review.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-set-ai-chat-retention-rules.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-how-to-test-an-ai-hiring-tool-for-bias.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-named-person-responsible-for-ai-risk-in-vendor-procurement.json",
+    "audits/phase-4.7/dispositions/2026/11/generated-when-should-a-business-disclose-ai-use-to-customers.json",
+    "audits/phase-4.7/dispositions/2026/12/generated-how-to-handle-exceptions-to-your-ai-usage-policy.json",
+    "audits/phase-4.7/dispositions/2026/12/generated-how-to-label-company-documents-for-safe-use-in-ai-tools.json",
+    "audits/phase-4.7/dispositions/routes.json",
+    "audits/routes.json",
+    "audits/spend-report.md",
+    "docs/SEMANTIC-CORE.md",
+    "site/content-facts.json",
+    "site/src/data/post/how-to-label-company-documents-for-safe-use-in-ai-tools.md"
+  ],
+  "gates": [
+    {
+      "name": "semantic-core",
+      "exit": 0
+    },
+    {
+      "name": "gate:registers",
+      "exit": 0
+    },
+    {
+      "name": "gate:editorial",
+      "exit": 0
+    },
+    {
+      "name": "gate:content",
+      "exit": 0
+    },
+    {
+      "name": "gate:human",
+      "exit": 0
+    },
+    {
+      "name": "gate:machine",
+      "exit": 0
+    }
+  ]
+}
