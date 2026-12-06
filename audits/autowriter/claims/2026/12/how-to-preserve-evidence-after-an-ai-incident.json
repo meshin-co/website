@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "slug": "how-to-preserve-evidence-after-an-ai-incident",
+  "title": "How to preserve evidence after an AI incident",
+  "format": "article",
+  "query": "how to preserve evidence after an ai incident",
+  "demand": {
+    "impressions": 0,
+    "position": null
+  },
+  "origin": "category",
+  "category": "governance",
+  "catchUp": {
+    "slot": "15:00",
+    "lateMinutes": 97
+  },
+  "runId": "47673951897-1",
+  "status": "claimed",
+  "claimedAt": "2026-12-06T16:37:21.382Z",
+  "expiresAt": "2026-12-20T16:37:21.382Z"
+}
