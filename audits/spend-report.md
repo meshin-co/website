@@ -1,21 +1,21 @@
 # Spend report: what writing each entry cost
 
-Generated-from: a9aadb78
-Generated-at: 2026-12-06T16:37:35.729Z
+Generated-from: bbbf8b393263a0e443f3b9adec6900af3f05077b
+Generated-at: 2026-12-06T16:43:35.031Z
 
 ## This month
 
-2026-12 so far: 0.244783 USD spent of the 25.00 USD monthly ceiling, 24.755217 USD left.
+2026-12 so far: 0.306128 USD spent of the 25.00 USD monthly ceiling, 24.693872 USD left.
 
-The figure is the spend of the UTC calendar month of 2026-12-06T16:37:35.729Z, the instant stamped in Generated-at. It counts the ledgers and records committed in this repository: every call they show, whether it wrote an entry, repaired one or ended with no entry. The ceiling job also counts the spend on branches that are not merged yet, so the figure it stops on can be higher. This file does not change at the turn of the month: after the last run it still says what 2026-12 had spent at that instant.
+The figure is the spend of the UTC calendar month of 2026-12-06T16:43:35.031Z, the instant stamped in Generated-at. It counts the ledgers and records committed in this repository: every call they show, whether it wrote an entry, repaired one or ended with no entry. The ceiling job also counts the spend on branches that are not merged yet, so the figure it stops on can be higher. This file does not change at the turn of the month: after the last run it still says what 2026-12 had spent at that instant.
 
 | What was paid for               | Cost (USD) |
 | ------------------------------- | ---------- |
-| Writing calls of entries        | 0.069632   |
+| Writing calls of entries        | 0.140887   |
 | Repair calls                    | 0.00       |
 | Runs that ended with no entry   | 0.00       |
-| Spend with no generation record | 0.175151   |
-| Everything paid for             | 0.244783   |
+| Spend with no generation record | 0.165241   |
+| Everything paid for             | 0.306128   |
 
 ## About this file
 
@@ -25,37 +25,37 @@ Cost means the cost of the writing calls of an entry: its draft and its correcti
 
 ## This entry
 
-The newest run: the run of the newest record, which was generated at 2026-12-05T08:30:59.832Z. A run that wrote an article and a term lists both.
+The newest run: the run of the newest record, which was generated at 2026-12-06T16:43:35.026Z. A run that wrote an article and a term lists both.
 
-| Generated (UTC)          | Format  | Slug                                             | Input tokens | Output tokens | Cost (USD) | Repair (USD) |
-| ------------------------ | ------- | ------------------------------------------------ | ------------ | ------------- | ---------- | ------------ |
-| 2026-12-05T08:30:59.832Z | article | how-to-handle-exceptions-to-your-ai-usage-policy | 32,102       | 7,506         | 0.069632   | 0.00         |
+| Generated (UTC)          | Format  | Slug                                          | Input tokens | Output tokens | Cost (USD) | Repair (USD) |
+| ------------------------ | ------- | --------------------------------------------- | ------------ | ------------- | ---------- | ------------ |
+| 2026-12-06T16:43:35.026Z | article | how-to-preserve-evidence-after-an-ai-incident | 32,500       | 7,751         | 0.071255   | 0.00         |
 
 ## Last 30 days
 
-The 30 days of 24 hours each that end at the newest record: after 2026-11-05T08:30:59.832Z and through 2026-12-05T08:30:59.832Z. The start is excluded and the end is included, so an entry generated exactly at the start is outside the window. The window ends at the newest record and not at the clock, so this file does not change at midnight. Read long after the last run, it still describes the 30 days before that run. These 30 days are not the UTC calendar month of the monthly spend ceiling in `site/engine.config.json`: that ceiling counts calendar months and counts every call the machine paid for, not only the writing calls of entries. This table counts the writing calls of entries only.
+The 30 days of 24 hours each that end at the newest record: after 2026-11-06T16:43:35.026Z and through 2026-12-06T16:43:35.026Z. The start is excluded and the end is included, so an entry generated exactly at the start is outside the window. The window ends at the newest record and not at the clock, so this file does not change at midnight. Read long after the last run, it still describes the 30 days before that run. These 30 days are not the UTC calendar month of the monthly spend ceiling in `site/engine.config.json`: that ceiling counts calendar months and counts every call the machine paid for, not only the writing calls of entries. This table counts the writing calls of entries only.
 
 | Format  | Entries | Input tokens | Output tokens | Cost (USD) |
 | ------- | ------- | ------------ | ------------- | ---------- |
-| all     | 41      | 1,138,459    | 281,014       | 2.543529   |
-| article | 41      | 1,138,459    | 281,014       | 2.543529   |
+| all     | 41      | 1,146,965    | 280,972       | 2.551825   |
+| article | 41      | 1,146,965    | 280,972       | 2.551825   |
 
 ## All time
 
-Every entry recorded: from 2026-11-03T05:36:35.954Z, the oldest record, through 2026-12-05T08:30:59.832Z, the newest. The first table counts the writing calls of entries only. The second table adds every other call the machine paid for, so its last row is the whole spend the ledgers and records show.
+Every entry recorded: from 2026-11-03T05:36:35.954Z, the oldest record, through 2026-12-06T16:43:35.026Z, the newest. The first table counts the writing calls of entries only. The second table adds every other call the machine paid for, so its last row is the whole spend the ledgers and records show.
 
 | Format  | Entries | Input tokens | Output tokens | Cost (USD) |
 | ------- | ------- | ------------ | ------------- | ---------- |
-| all     | 44      | 1,195,859    | 299,808       | 2.694899   |
-| article | 44      | 1,195,859    | 299,808       | 2.694899   |
+| all     | 45      | 1,228,359    | 307,559       | 2.766154   |
+| article | 45      | 1,228,359    | 307,559       | 2.766154   |
 
 | What was paid for               | Cost (USD) |
 | ------------------------------- | ---------- |
-| Writing calls of entries        | 2.694899   |
+| Writing calls of entries        | 2.766154   |
 | Repair calls                    | 0.00       |
 | Runs that ended with no entry   | 0.533207   |
-| Spend with no generation record | 0.175151   |
-| Everything paid for             | 3.403257   |
+| Spend with no generation record | 0.165241   |
+| Everything paid for             | 3.464602   |
 
 ## Every entry
 
@@ -63,6 +63,7 @@ One row per generation record, newest first. The cost is the cost of its writing
 
 | Generated (UTC)          | Format  | Slug                                                       | Input tokens | Output tokens | Cost (USD) | Repair (USD) |
 | ------------------------ | ------- | ---------------------------------------------------------- | ------------ | ------------- | ---------- | ------------ |
+| 2026-12-06T16:43:35.026Z | article | how-to-preserve-evidence-after-an-ai-incident              | 32,500       | 7,751         | 0.071255   | 0.00         |
 | 2026-12-05T08:30:59.832Z | article | how-to-handle-exceptions-to-your-ai-usage-policy           | 32,102       | 7,506         | 0.069632   | 0.00         |
 | 2026-11-30T21:25:55.761Z | article | what-ai-controls-should-boards-ask-internal-audit-to-test  | 45,581       | 9,593         | 0.093546   | 0.00         |
 | 2026-11-29T18:22:09.777Z | article | how-to-test-an-ai-hiring-tool-for-bias                     | 17,719       | 4,582         | 0.040629   | 0.00         |
@@ -114,7 +115,7 @@ The model and the two rates, in USD per million tokens, that each cost was compu
 
 | Model         | Input USD per million tokens | Output USD per million tokens | Entries | First                    | Last                     |
 | ------------- | ---------------------------- | ----------------------------- | ------- | ------------------------ | ------------------------ |
-| gpt-6.1-terra | 1                            | 5                             | 44      | 2026-11-03T05:36:35.954Z | 2026-12-05T08:30:59.832Z |
+| gpt-6.1-terra | 1                            | 5                             | 45      | 2026-11-03T05:36:35.954Z | 2026-12-06T16:43:35.026Z |
 
 ## Warnings
 
@@ -124,7 +125,7 @@ Each line below needs a person to look at it: it says what could not be counted 
 
 ## Waiting for a record
 
-These ledgers have no generation record yet, and a claim that is still in force says one is expected: the run that holds the topic has not merged its entry. Together they cost 0.159202 USD, and the paid tables already count that spend under Spend with no generation record. Nothing is wrong and no person has to act: a line leaves this list when its record reaches the tree, and moves to Warnings if its claim lapses first.
+These ledgers have no generation record yet, and a claim that is still in force says one is expected: the run that holds the topic has not merged its entry. Together they cost 0.149292 USD, and the paid tables already count that spend under Spend with no generation record. Nothing is wrong and no person has to act: a line leaves this list when its record reaches the tree, and moves to Warnings if its claim lapses first.
 
 - how-to-alert-on-ai-agent-failure-rates: its ledger records a generation of 0.014284 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-19T17:06:12.433Z, so the record is still expected
 - how-to-approve-changes-to-ai-prompts-used-in-production: its ledger records a generation of 0.014167 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-12T08:25:24.113Z, so the record is still expected
@@ -132,7 +133,6 @@ These ledgers have no generation record yet, and a claim that is still in force 
 - how-to-arrange-after-hours-on-call-coverage-for-ai-systems: its ledger records a generation of 0.016682 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-18T19:54:51.469Z, so the record is still expected
 - how-to-collect-and-act-on-employee-feedback-about-ai-tools: its ledger records a generation of 0.016651 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-17T12:02:11.651Z, so the record is still expected
 - how-to-label-company-documents-for-safe-use-in-ai-tools: its ledger records a generation of 0.009332 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-20T08:07:43.135Z, so the record is still expected
-- how-to-preserve-evidence-after-an-ai-incident: its ledger records a generation of 0.00991 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-20T16:37:21.382Z, so the record is still expected
 - how-to-redact-sensitive-data-from-llm-application-logs: its ledger records a generation of 0.018093 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-10T18:23:47.455Z, so the record is still expected
 - how-to-replay-failed-ai-agent-runs: its ledger records a generation of 0.013757 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-15T11:45:17.849Z, so the record is still expected
 - how-to-resolve-disagreements-over-ai-project-risk: its ledger records a generation of 0.014307 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-15T19:55:57.825Z, so the record is still expected
