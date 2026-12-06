@@ -1,21 +1,21 @@
 # Spend report: what writing each entry cost
 
-Generated-from: 94e6dbd58fb0fad0495d790b3394c460f31bb100
-Generated-at: 2026-12-05T17:06:32.642Z
+Generated-from: be21870f
+Generated-at: 2026-12-06T08:07:56.042Z
 
 ## This month
 
-2026-12 so far: 0.225541 USD spent of the 25.00 USD monthly ceiling, 24.774459 USD left.
+2026-12 so far: 0.234873 USD spent of the 25.00 USD monthly ceiling, 24.765127 USD left.
 
-The figure is the spend of the UTC calendar month of 2026-12-05T17:06:32.642Z, the instant stamped in Generated-at. It counts the ledgers and records committed in this repository: every call they show, whether it wrote an entry, repaired one or ended with no entry. The ceiling job also counts the spend on branches that are not merged yet, so the figure it stops on can be higher. This file does not change at the turn of the month: after the last run it still says what 2026-12 had spent at that instant.
+The figure is the spend of the UTC calendar month of 2026-12-06T08:07:56.042Z, the instant stamped in Generated-at. It counts the ledgers and records committed in this repository: every call they show, whether it wrote an entry, repaired one or ended with no entry. The ceiling job also counts the spend on branches that are not merged yet, so the figure it stops on can be higher. This file does not change at the turn of the month: after the last run it still says what 2026-12 had spent at that instant.
 
 | What was paid for               | Cost (USD) |
 | ------------------------------- | ---------- |
 | Writing calls of entries        | 0.069632   |
 | Repair calls                    | 0.00       |
 | Runs that ended with no entry   | 0.00       |
-| Spend with no generation record | 0.155909   |
-| Everything paid for             | 0.225541   |
+| Spend with no generation record | 0.165241   |
+| Everything paid for             | 0.234873   |
 
 ## About this file
 
@@ -54,8 +54,8 @@ Every entry recorded: from 2026-11-03T05:36:35.954Z, the oldest record, through 
 | Writing calls of entries        | 2.694899   |
 | Repair calls                    | 0.00       |
 | Runs that ended with no entry   | 0.533207   |
-| Spend with no generation record | 0.155909   |
-| Everything paid for             | 3.384015   |
+| Spend with no generation record | 0.165241   |
+| Everything paid for             | 3.393347   |
 
 ## Every entry
 
@@ -124,13 +124,14 @@ Each line below needs a person to look at it: it says what could not be counted 
 
 ## Waiting for a record
 
-These ledgers have no generation record yet, and a claim that is still in force says one is expected: the run that holds the topic has not merged its entry. Together they cost 0.13996 USD, and the paid tables already count that spend under Spend with no generation record. Nothing is wrong and no person has to act: a line leaves this list when its record reaches the tree, and moves to Warnings if its claim lapses first.
+These ledgers have no generation record yet, and a claim that is still in force says one is expected: the run that holds the topic has not merged its entry. Together they cost 0.149292 USD, and the paid tables already count that spend under Spend with no generation record. Nothing is wrong and no person has to act: a line leaves this list when its record reaches the tree, and moves to Warnings if its claim lapses first.
 
 - how-to-alert-on-ai-agent-failure-rates: its ledger records a generation of 0.014284 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-19T17:06:12.433Z, so the record is still expected
 - how-to-approve-changes-to-ai-prompts-used-in-production: its ledger records a generation of 0.014167 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-12T08:25:24.113Z, so the record is still expected
 - how-to-approve-employee-requests-to-use-a-new-ai-tool: its ledger records a generation of 0.006194 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-11T19:11:31.365Z, so the record is still expected
 - how-to-arrange-after-hours-on-call-coverage-for-ai-systems: its ledger records a generation of 0.016682 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-18T19:54:51.469Z, so the record is still expected
 - how-to-collect-and-act-on-employee-feedback-about-ai-tools: its ledger records a generation of 0.016651 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-17T12:02:11.651Z, so the record is still expected
+- how-to-label-company-documents-for-safe-use-in-ai-tools: its ledger records a generation of 0.009332 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-20T08:07:43.135Z, so the record is still expected
 - how-to-redact-sensitive-data-from-llm-application-logs: its ledger records a generation of 0.018093 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-10T18:23:47.455Z, so the record is still expected
 - how-to-replay-failed-ai-agent-runs: its ledger records a generation of 0.013757 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-15T11:45:17.849Z, so the record is still expected
 - how-to-resolve-disagreements-over-ai-project-risk: its ledger records a generation of 0.014307 USD (verdict: open) and no generation record names it yet; its claim holds the topic until 2026-12-15T19:55:57.825Z, so the record is still expected

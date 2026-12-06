@@ -1,0 +1,21 @@
+{
+  "schema": 1,
+  "slug": "how-to-label-company-documents-for-safe-use-in-ai-tools",
+  "title": "How to label company documents for safe use in AI tools",
+  "format": "article",
+  "query": "how to label company documents for safe use in ai tools",
+  "demand": {
+    "impressions": 0,
+    "position": null
+  },
+  "origin": "category",
+  "category": "governance",
+  "catchUp": {
+    "slot": "06:00",
+    "lateMinutes": 127
+  },
+  "runId": "47626097233-1",
+  "status": "claimed",
+  "claimedAt": "2026-12-06T08:07:43.135Z",
+  "expiresAt": "2026-12-20T08:07:43.135Z"
+}
